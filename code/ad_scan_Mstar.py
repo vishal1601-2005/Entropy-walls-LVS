@@ -3,7 +3,7 @@ Case I (m_AD > m_mod): Y_B = eta * eps*|phi0|^2*T_AD/(4 m_AD M^2) * D,  D = (T_R
 Inputs: explicit Swiss-cheese vacua (Table 2 of the paper) and the K3 fibre-modulus scaling."""
 import numpy as np
 from scipy.optimize import brentq
-M=2.435e18; Yobs=8.6e-11; r=1/6.; g=106.75; c=1.0; lam=1.0; eta=28/79; gs=0.3
+M=2.435e18; Yobs=8.6e-11; r=0.025; g=106.75; c=1.0; lam=1.0; eta=28/79; gs=0.3   # r_i = 0.025: largest energy fraction allowed by the LVS barrier (barrier.py); the earlier r_i = 1/6 is the harmonic estimate for a Planckian displacement
 V2=np.array([1.0e16,4.3e14,8.9e12,4.1e11,7.9e9,4.2e8,7.1e6,4.8e5,1.8e4,2.5e3])
 m2=np.array([2.4e-6,2.9e-4,1.0e-1,1.1e1,4.4e3,3.8e5,2.0e8,1.2e10,2.0e12,4.0e13])
 T2=np.array([6.4e-19,8.6e-16,5.6e-12,6.2e-9,5.0e-5,4.1e-2,2.7e2,1.3e5,2.7e8,2.5e10])
@@ -33,8 +33,8 @@ zc=lambda V: (Ms(V)**2/(((1/5)**0.5*0.1*(M/V)*1.0)**0.5*1.0))**(2/3)/M   # |phi0
 zc=lambda V: (Ms(V)**4/(((1/5)**0.5)*0.1*(M/V)))**(1/3)/M
 zs=lambda V: Ms(V)/M
 if __name__=="__main__":
-    print("check zeta=1: swiss eps=1.2,0.51,0.16 ->",["%.2e"%Vmax(1,e) for e in (1.2,0.51,0.16)],"(paper 1.1e6, 5.9e5, 2.8e5)")
-    print("check zeta=1: K3    eps=1.2,0.51,0.16 ->",["%.2e"%Vmax(1,e,'k3') for e in (1.2,0.51,0.16)],"(paper 2.5e5, 1.5e5, 7.3e4)")
+    print("check zeta=1: swiss eps=1.2,0.51,0.16 ->",["%.2e"%Vmax(1,e) for e in (1.2,0.51,0.16)],"(r_i=1/6 gave 1.1e6, 5.9e5, 2.8e5)")
+    print("check zeta=1: K3    eps=1.2,0.51,0.16 ->",["%.2e"%Vmax(1,e,'k3') for e in (1.2,0.51,0.16)],"(r_i=1/6 gave 2.5e5, 1.5e5, 7.3e4)")
     for z in (1,0.3,0.1,0.03,0.01,0.003):
         print("zeta=%g swiss %s  k3 %s"%(z,["%.1e"%Vmax(z,e) for e in (1.2,0.51,0.16)],["%.1e"%Vmax(z,e,'k3') for e in (1.2,0.51,0.16)]))
     for name,fz in (("|phi0|=Ms",zc),("M*=Ms",zs)):

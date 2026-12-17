@@ -1,3 +1,5 @@
+# NOTE: attractor (decay-bath) start at T = 3 TeV. Valid where T_cross > T_*; for lighter moduli the freeze-out occurs in the
+# pre-existing bath and the efficiencies are larger (still negligible); use twobath.history() for the full history.
 import numpy as np, json, warnings
 warnings.filterwarnings("ignore")
 from scipy.integrate import solve_ivp

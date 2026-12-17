@@ -1,0 +1,563 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,graphicx,hyperref}
+\graphicspath{{figures/}}
+\newcommand{\Mpl}{M_{\rm Pl}}
+\newcommand{\vol}{\mathcal{V}}
+\newcommand{\Tst}{T_*}
+\newcommand{\Tx}{T_\times}
+\setlength{\emergencystretch}{2em}
+\begin{document}
+
+\title{The Dark-Radiation Budget of Baryogenesis\\ in Modulus-Dominated Universes}
+\author{Vishal H. Thakur\\ \small Department of Physics, Fergusson College, Pune, Maharashtra 411004, India\\ \small ORCID 0009-0008-8406-0508 \quad beingcosmic44@gmail.com}
+\date{}
+\maketitle
+
+\begin{abstract}
+A modulus that dominates the early universe erases any earlier baryon asymmetry, so the asymmetry must be produced in its decay. We show that when the modulus has a light axion partner this requirement is a dark-radiation problem. The width to the axion is fixed by the K\"ahler geometry, which caps the branching ratio of every visible decay chain, and the baryon number per decay needed for the observed asymmetry scales as the square root of $\Delta N_{\rm eff}$. The result is a budget: a visible fermion pair of mass $M$ can supply the asymmetry only if $M$ exceeds $10^{-3}$--$10^{-1}$ of the modulus mass, for a mass that depends on the modulus as a power law, whatever the matter K\"ahler metric. We derive the axion width in closed form for no-scale moduli and evaluate it exactly for the volume and fibre moduli of explicit Large Volume Scenario (LVS) vacua. Two supporting results make the argument independent of the source: a two-bath dilution law for pre-existing asymmetries, and a bound $F\lesssim4\times10^{10}$ GeV on axion-driven, sphaleron-mediated mechanisms that follows from kinetic energy alone. In LVS these leave baryon-violating modulus decay through a heavy higgsino or gaugino pair, with masses above about $10^4$ GeV, as the only decay route we find, and at TeV-scale supersymmetry it is closed. Affleck--Dine baryogenesis is under control only at small volume or with sequestered soft terms.
+\end{abstract}
+
+\section{Introduction}
+
+String compactifications contain moduli that are light compared with the string scale and couple to matter only through Planck-suppressed interactions. Their coherent oscillations come to dominate the energy density before decay: the cosmological moduli problem \cite{Coughlan,BKN,dCCQR}. In the Large Volume Scenario \cite{BBCQ,CQS} the volume modulus has mass $m\sim\Mpl\vol^{-3/2}$ and the gravitino mass is $m_{3/2}\sim\Mpl/\vol$. TeV-scale soft terms need $\vol\sim10^{14}$--$10^{15}$, for which $m$ is of order $10$--$100$ keV and the modulus decays after BBN unless it is diluted \cite{CPS}.
+
+Three general facts constrain baryogenesis in a modulus-dominated universe. We call the suppression of any pre-decay asymmetry by the entropy released in the decay the \emph{entropy wall}, and the range of temperatures in which electroweak sphalerons are in equilibrium the \emph{sphaleron window}. First, an asymmetry produced before the decay is diluted by the entropy released. Second, the Hubble rate during the EMDE is far larger than in radiation domination at the same temperature, so electroweak sphalerons may or may not be in equilibrium when one expects. Third, an asymmetry sourced by a CP-odd background is limited by how fast that background can move. A fourth fact decides what survives: a modulus with a light axion decays to it with a width fixed by the geometry, so that baryogenesis in the decay and dark radiation compete for the same width. The aim of this paper is to make each statement quantitative, to show that the last one gives a budget for baryogenesis, and to follow the consequences for LVS.
+
+\paragraph{Results.}
+(1) \emph{The budget} (sections~\ref{sec:dr}, \ref{sec:budget}). For a modulus with a light axion the width $\Gamma_{aa}$ is geometric, eq.~(\ref{eq:gaan}) and eq.~(\ref{eq:gaageneral}), so the branching ratio of any visible channel is $\mathrm{Br}_X\le B_a^{\max}\Gamma_X/\Gamma_{aa}$ and the required baryon number per decay scales as $\sqrt{\Delta N_{\rm eff}}$. A visible fermion pair of mass $M_X$ can supply the asymmetry only if $M_X/m\ge\sqrt{R_{\min}/12\kappa_X^2}$, eq.~(\ref{eq:Mmin}); we check the width exactly for the volume and fibre moduli of explicit LVS vacua. (2) \emph{The entropy wall} (section~\ref{sec:emde}). The plasma of a moduli-dominated universe contains two baths, the one fed by the decays and the pre-existing one. An asymmetry in the first is diluted as $T_R^5$ with an analytic coefficient; in the second it is diluted by a plateau $\simeq20\sqrt{c_\Gamma}\,m/\Mpl$ independent of $T_{\rm gen}$; the full numerical solution follows the sum. (3) \emph{The sphaleron window} (sections~\ref{sec:sph}, \ref{sec:boltz}). Sphalerons are in equilibrium in a finite window that closes for $T_R\lesssim 2.6$ MeV; baryon-violating decays are converted with efficiency $\eta_B\simeq1$ for $T_R\lesssim30$ GeV and lepton-violating decays with $\eta_L\propto T_R^4$. (4) \emph{A source-independent kinetic bound} (section~\ref{sec:axion}). Any axion-driven, sphaleron-mediated mechanism obeys $F\lesssim4.2\times10^{10}$ GeV; for asymmetries generated at $T_{\rm gen}$ in the decay bath, $T_R\gtrsim 6\,{\rm GeV}\,(T_{\rm gen}/131.7\,{\rm GeV})$ (section~\ref{sec:generic}). (5) \emph{Application to LVS} (section~\ref{sec:lvs}). The results are translated into bounds on $\vol$ in explicit Swiss-cheese and K3-fibred vacua, with BBN imposed, and into the baryon number per decay required of baryon-violating decays in the sequestered window. (6) The Affleck--Dine mechanism is analysed with attention to the validity of the effective field theory (section~\ref{sec:ad}).
+
+\paragraph{Relation to earlier work.}
+Kane and Winkler \cite{KW} showed that modulus decay erases any earlier asymmetry, that electroweak baryogenesis and leptogenesis then fail in the IIB, heterotic and $G_2$ constructions they consider, and that $10^{-4}$--$10^{-3}$ baryons per modulus decay are required; they supply them through the chain modulus $\to$ gaugino pair $\to$ $udd$. The dilution $Y_B\propto(T_R/T_c)^5$ and the existence of a maximal sphaleron temperature are due to \cite{DLR,McDonald}; the suppression of lepton asymmetries at low reheating temperature to \cite{Garcia}; the relation between axion rotation, PQ charge and baryon number to \cite{CoHarigaya,Snowmass,Asadi}; Affleck--Dine baryogenesis in the presence of late-decaying moduli to \cite{ADS,KN,KSWY}, and in LVS to \cite{HKT1}, including sequestered type IIB models \cite{ACM}; baryogenesis from gaugino decay in a thermal universe to \cite{Cui,ACN,ACNb}; baryogenesis in an EMDE with sphaleron washout to \cite{Haghi}. The width of a modulus to its own massless axion is given in \cite{KW,HNT,CCQ}, and its role as dark radiation in LVS is studied in \cite{CCQ,HT}. What we add is: the consequence of that width for baryogenesis, the dark-radiation budget, which ties the baryon number per decay to $\Delta N_{\rm eff}$ for any modulus with a light axion, with the axion width in closed form and exactly for the volume and fibre moduli, and the resulting bound on the mass and modulus coupling of any visible fermion pair; the two-bath dilution law, which gives the dilution of a pre-existing asymmetry and the range of validity of the $T_R^5$ law; the sphaleron window and the efficiencies $\eta_{B,L}$ in closed form with the lattice rate; the multi-axion kinetic bound and its dark-matter version, evaluated along the full history of explicit LVS vacua; explicit LVS vacua and the volume bounds channel by channel, with BBN imposed on the baryon-violating channel; the explicit supergravity result that the gaugino channel is closed for $f=T_s$ in LVS and the computation of the Higgs-sector couplings; and the check of the Affleck--Dine analysis against the validity of the effective theory.
+
+Throughout, $\Mpl=2.435\times10^{18}$ GeV is the reduced Planck mass and $Y_B^{\rm obs}=8.6\times10^{-11}$.
+
+\section{Moduli domination and entropy production}\label{sec:emde}
+
+Let the lightest long-lived modulus $\phi$, of mass $m$, decay with width $\Gamma$ to radiation:
+\begin{equation}
+\dot\rho_\phi+3H\rho_\phi=-\Gamma\rho_\phi,\qquad \dot\rho_R+4H\rho_R=\Gamma\rho_\phi,\qquad H^2=\frac{\rho_\phi+\rho_R}{3\Mpl^2}.
+\label{eq:boltz}
+\end{equation}
+We define $T_R$ by $\Gamma=H_{\rm RD}(T_R)$,
+\begin{equation}
+\Gamma=\sqrt{\frac{\pi^2 g_R}{90}}\,\frac{T_R^2}{\Mpl},\qquad g_R\equiv g_*(T_R).
+\label{eq:TR}
+\end{equation}
+We assume that $\phi$ dominates before it decays, as is generic for an initial displacement of order $\Mpl$; for a small displacement the dilution is absent but BBN and dark radiation constrain the model, and our bounds are for the dominating case.
+
+For $H\gg\Gamma$ the radiation reaches a quasi-stationary state with $\rho_R\propto a^{-3/2}$ \cite{GKR}. Then $(4-\tfrac32)H\rho_R=\Gamma\rho_\phi$, so $\rho_R=\tfrac65\Gamma\Mpl^2H$ and
+\begin{equation}
+H(T)=\frac{\pi^2 g_*(T)}{36}\frac{T^4}{\Gamma\Mpl^2}=\kappa\,\frac{T^4}{T_R^2\Mpl},\qquad
+\kappa=\frac{\pi^2 g_*(T)/36}{\sqrt{\pi^2g_R/90}},\qquad T\propto a^{-3/8}.
+\label{eq:Hss}
+\end{equation}
+For $g_*=106.75$, $g_R=10.75$ the coefficient exceeds the usual $\sqrt{\pi^2g_*/90}$ by a factor 7.9. We have checked eq.~(\ref{eq:Hss}) against numerical solutions of eq.~(\ref{eq:boltz}) at $T=131.7$ GeV to better than $0.1\%$.
+
+\paragraph{Dilution in the decay bath.}
+The comoving entropy $S=sa^3$ scales as $T^{-5}$ in this regime. An asymmetry frozen into the comoving volume at temperature $T_{\rm gen}$ in the bath fed by the decays is reduced by
+\begin{equation}
+\mathcal D\equiv\frac{S(T_{\rm gen})}{S_{\rm fin}}=\mathcal C\left(\frac{T_R}{T_{\rm gen}}\right)^5,\qquad
+\mathcal C=\frac{16}{75}\,\kappa_Y\,\frac{g_R}{g_*(T_{\rm gen})}\simeq0.16\,\frac{g_R}{g_*(T_{\rm gen})}.
+\label{eq:D}
+\end{equation}
+Here $\kappa_Y\equiv\rho_{\phi,i}a_i^3/(S_{\rm fin}T_R)$ is the yield of the modulus in units of $T_R/m$; $\kappa_Y=3/4$ for sudden decay, which gives the numerical coefficient, and $0.70$--$1.0$ in the numerical solutions. The coefficient follows from matching eq.~(\ref{eq:Hss}) to the final entropy (appendix~A). It gives $0.016$ for $T_R\lesssim50$ MeV and $0.11$--$0.14$ for $0.2\lesssim T_R\lesssim60$ GeV, in agreement with a numerical solution started on the attractor.
+
+\paragraph{The pre-existing bath.}
+Equation~(\ref{eq:D}) assumes that the radiation at $T_{\rm gen}$ is produced by the decays. Suppose instead that the modulus starts to oscillate at $H=m$ in a bath of primordial radiation left by the inflaton, with a fraction $r_i$ of the energy in the modulus ($\rho_i=3r_im^2\Mpl^2$; the largest value allowed by the LVS potential is $r_i=0.025$, see below). This assumes that the inflaton has reheated the universe above the temperature of that bath, $T_i=[90(1-r_i)/\pi^2g_i]^{1/4}\sqrt{m\Mpl}$, before $H=m$. The primordial radiation cools as $T\propto a^{-1}$ and dominates the temperature until it falls below the decay product, which cools as $a^{-3/8}$. Using $H=m\sqrt{r_i}\,(a_i/a)^{3/2}$ during modulus domination, the two have equal energy density at
+\begin{equation}
+\Tx=T_i\left[\frac25\,\frac{\sqrt{r_i}}{1-r_i}\,\frac{\Gamma}{m}\right]^{2/5}\simeq0.19\,T_R^{4/5}\,(m\Mpl)^{1/10}\qquad(r_i=0.025,\ g_R=10.75),
+\label{eq:Tx}
+\end{equation}
+where the coefficient is $0.28$ for $g_R\simeq80$.
+Above $\Tx$ the plasma is the pre-existing bath, whose comoving entropy is constant; an asymmetry produced there is diluted by a plateau independent of $T_{\rm gen}$,
+\begin{equation}
+\mathcal D_{\rm tr}=\frac43\,\kappa_Y\,\frac{1-r_i}{r_i}\,\frac{T_R}{T_i}=\frac43\,\kappa_Y\,\frac{(1-r_i)^{3/4}}{r_i}\left(\frac{g_i}{g_R}\right)^{1/4}\sqrt{\frac{c_\Gamma}{4\pi}}\;\frac{m}{\Mpl}\ \simeq\ (11\text{--}20)\sqrt{c_\Gamma}\,\frac{m}{\Mpl},
+\label{eq:Dtr}
+\end{equation}
+where $\Gamma=c_\Gamma m^3/4\pi\Mpl^2$, the range corresponds to $g_R=106.75$ down to $10.75$ with $\kappa_Y=3/4$ and $r_i=0.025$, and the derivation is in appendix~A. At $\Tx$ the two baths have equal energy and hence equal entropy, so eqs.~(\ref{eq:D}) and (\ref{eq:Dtr}) match there. (eq.~(\ref{eq:Tx}) assumes that $g_*$ changes little between $T_i$ and $T_\times$, i.e.\ $T_\times\gtrsim1$ GeV; for lighter moduli $\mathcal D_{\rm tr}$ is the answer at $T_{\rm gen}=131.7$ GeV in any case.) Table~\ref{tab:twobath} and figure~\ref{fig:dilution} compare with the full numerical solution of eq.~(\ref{eq:boltz}) started at $H=m$: it follows $\mathcal D\simeq\mathcal D_{\rm ss}+\mathcal D_{\rm tr}$ to $1\%$ well inside either regime and to about $15\%$ at the crossover.
+
+\paragraph{Initial energy and the LVS barrier.}
+The energy fraction $r_i$ is not free in LVS, because the potential of the volume modulus has a finite barrier toward decompactification. We evaluate the potential along the valley $\tau_s(\vol)$ with the reduced form $V=\alpha/\vol-\beta/\vol^2+\delta/\vol^3$ (it agrees with the full $\mathcal N=1$ potential to $10^{-6}$ at and above the minimum) for each of the ten explicit vacua. The barrier height is $\Delta V=(0.074$--$0.076)\,m^2\Mpl^2$ at every volume, since both scale as $\vol^{-3}$. A Planckian displacement of the canonical field $\chi=\sqrt{3/2}\,\Mpl\ln\tau_b$ toward larger volume stores $0.066\,m^2\Mpl^2$, just below the barrier, while toward smaller volume it stores $(7.6$--$7.8)\,m^2\Mpl^2$, about $10^2$ times the barrier: the field would overshoot and decompactify. The energy fraction at $H=m$ is therefore bounded by $r_i\le\Delta V/3m^2\Mpl^2=0.025$, a factor $6.7$ below the harmonic estimate $\Delta^2/6\Mpl^2=1/6$ for $\Delta=\Mpl$. We take $r_i=0.025$ as the benchmark. A smaller $r_i$, a displacement tuned toward the minimum, weakens the dilution of pre-existing asymmetries as $1/r_i$, so the limits that rest on $\mathcal D_{\rm tr}$ are statements about generic initial conditions; appendix~\ref{app:rob} gives the scaling.
+
+\begin{table}[h]\centering\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{cccccccc}\toprule
+$\vol$ & $m$ [GeV] & $T_R$ [GeV] & $T_\times$ [GeV] & $\mathcal D_{\rm num}$ & $\mathcal D_{\rm ss}$ & $\mathcal D_{\rm tr}$ & $\mathcal D_{\rm ss}+\mathcal D_{\rm tr}$\\ \midrule
+\input{tab_twobath.tex}
+\end{tabular}
+\caption{Dilution of an asymmetry frozen at $T_{\rm gen}=131.7$ GeV in explicit Swiss-cheese vacua (section~\ref{sec:lvs}; $m=m_{\tau_b}$, $c_\Gamma=1$, $r_i=0.025$): full numerical solution from $H=m$ and the two terms of eqs.~(\ref{eq:D}), (\ref{eq:Dtr}) with the numerical $\kappa_Y$. The decay-bath law fails once $T_\times<T_{\rm gen}$.}\label{tab:twobath}\end{table}
+
+\begin{figure}[h]\centering
+\includegraphics[width=0.96\textwidth]{fig_dilution.png}
+\caption{Left: dilution $\mathcal D(131.7\ {\rm GeV})$ along the Swiss-cheese family ($m=c_m\Mpl\vol^{-3/2}$, $c_m$ from the explicit vacua, $c_\Gamma=1$): decay-bath law (dashed), plateau (dotted), their sum (solid) and the full numerical solution (open circles). Right: crossover temperature $T_\times$ and $T_R$; the decay-bath law applies at $T_{\rm gen}$ only where $T_\times>T_{\rm gen}$.}
+\label{fig:dilution}\end{figure}
+
+Three consequences are used below. First, the decay-bath law at $T_{\rm gen}=131.7$ GeV applies only if $T_\times\gtrsim T_{\rm gen}$, that is $m\gtrsim6\times10^6$ GeV or $T_R\gtrsim1.6$ GeV (for $c_\Gamma=1$). All bounds quoted below that rely on $T_R\gtrsim6$ GeV satisfy this. Second, for smaller $T_R$ the decay-bath values are not attained by any modulus: for $T_R=18$ MeV one has $m\simeq2\times10^5$ GeV, $T_\times\simeq2$ GeV, and the true dilution at $131.7$ GeV is $\mathcal D_{\rm tr}\simeq2\times10^{-12}$ rather than $\mathcal D_{\rm ss}=7.6\times10^{-22}$; the decay-bath value at $131.7$ GeV is unreachable for any $m\le\Mpl$ since $T_\times\lesssim36$ GeV. Third, an asymmetry of any origin, produced at any temperature before the modulus oscillates, survives only as $\mathcal D_{\rm tr}Y^{\rm init}$. With $m=c_m\Mpl\vol^{-3/2}$ this is $\simeq15\,\vol^{-3/2}\,Y^{\rm init}$, so even a maximal $Y^{\rm init}\sim10^{-2}$ reaches $Y_B^{\rm obs}$ only for $\vol\lesssim1.6\times10^6$ (for $r_i=0.025$; the limit scales as $r_i^{-2/3}c_\Gamma^{1/3}$, appendix~\ref{app:rob}).
+
+\section{Electroweak sphalerons in an EMDE}\label{sec:sph}
+
+\subsection{Susceptibility}
+A sphaleron transition changes Chern--Simons number by $\Delta N_{\rm CS}=\pm1$ and produces twelve left-handed doublet fermions. A bias $\mu_{\rm CS}$ conjugate to $N_{\rm CS}$ enforces $n_g(3\mu_Q+\mu_L)=\mu_{\rm CS}$. Imposing Yukawa equilibrium ($\mu_u=\mu_Q+\mu_H$, $\mu_d=\mu_Q-\mu_H$, $\mu_e=\mu_L-\mu_H$), hypercharge neutrality and $B-L=0$, one finds (appendix~B)
+\begin{equation}
+n_B=\tfrac{12}{79}T^2\mu_{\rm CS}\quad\Rightarrow\quad Y_B=\xi\,\frac{\mu_{\rm CS}}{T},\qquad \xi=\frac{12/79}{2\pi^2g_*/45}=3.24\times10^{-3}.
+\end{equation}
+With $\mu_{\rm CS}=0$ the same system gives the standard $B=\tfrac{28}{79}(B-L)$. In an EMDE the Hubble rate at $T\sim150$ GeV is enhanced by $7.9\,T^2/T_R^2$ relative to radiation domination, and the electron Yukawa coupling is out of equilibrium for $T_R\lesssim15$ GeV. Removing $e_R$ from the equilibrium network lowers $\xi$ by $4\%$.
+
+\subsection{Rate and equilibrium window}
+The lattice rate for $m_H=125$ GeV is \cite{DRT14}
+\begin{equation}
+\frac{\Gamma_{\rm sph}}{T^4}=\begin{cases}\exp(0.83\,T/{\rm GeV}-147.7), & 130\ {\rm GeV}<T<T_c,\\ 18\,\alpha_W^5,& T>T_c,\end{cases}\qquad T_c=159\ {\rm GeV}.
+\label{eq:rate}
+\end{equation}
+In radiation domination sphalerons freeze out at $T_*=131.7\pm2.3$ GeV, where the washout rate $\lambda_{\rm sph}=c^{-1}\Gamma_{\rm sph}/T^3$ equals $H$. We fix $c=0.12$ (i.e.\ $1/c\simeq8.5$) to reproduce this value; it is a calibration, not a prediction, and we vary it by a factor of ten below. In an EMDE $H$ is given by eq.~(\ref{eq:Hss}) and grows as $T^4$, whereas $\Gamma_{\rm sph}/T^3$ grows only as $T$ above $T_c$. Equilibrium therefore holds only in a window
+\begin{equation}
+T_*(T_R)<T<T_{\rm up}(T_R),\qquad T_{\rm up}^3=\frac{18\,\alpha_W^5\,T_R^2\Mpl}{c\,\kappa}.
+\label{eq:window}
+\end{equation}
+The scaling $T_{\rm up}\propto T_R^{2/3}$ is due to \cite{DLR}; the lattice rate fixes the coefficient and the broken-phase fit fixes the lower edge (table~\ref{tab:window}). The window closes when $T_{\rm up}=T_c$, i.e.
+\begin{equation}
+T_R^{\rm eq}=\left(\frac{c\,\kappa\,T_c^3}{18\,\alpha_W^5\Mpl}\right)^{1/2}=2.6\ {\rm MeV}
+\end{equation}
+(0.8--8.1 MeV for $c\to c/10,\,10c$), at or below the BBN bound. The fit (\ref{eq:rate}) is discontinuous at $T_c$ by a factor $\sim5$, so edges near $T_c$ are uncertain by a few GeV.
+
+\begin{table}[h]\centering
+\begin{tabular}{lcccc}\toprule
+$T_R$ & 18 MeV & 56 MeV & 1 GeV & 10 GeV\\ \midrule
+$T_*$ [GeV] & 156 & 153 & 145 & 139\\
+$T_{\rm up}$ [GeV] & 582 & 1296 & $\gtrsim3000$ & $\gtrsim3000$\\ \bottomrule
+\end{tabular}
+\caption{Sphaleron equilibrium window in the decay bath of an EMDE (steady state, eq.~(\ref{eq:Hss})); this description holds at $T\sim T_*$ for $m\gtrsim6\times10^6$ GeV, i.e.\ $T_R\gtrsim1.6$ GeV (section~\ref{sec:emde}). For lighter moduli the window has no upper edge in the pre-existing bath and the freeze-out temperature is $135$--$143$ GeV (table~\ref{tab:fs}).}\label{tab:window}\end{table}
+
+\subsection{Washout and conversion efficiencies}\label{sec:boltz}
+Let each modulus decay create baryon number $\epsilon_B$ and lepton number $\epsilon_L$. With comoving densities $N_X=n_Xa^3$, $N_\phi=\rho_\phi a^3/m$,
+\begin{equation}
+\dot N_{B-L}=(\epsilon_B-\epsilon_L)\Gamma N_\phi,\qquad
+\dot N_B=\epsilon_B\Gamma N_\phi-\lambda_{\rm sph}(T)\Big(N_B-\tfrac{28}{79}N_{B-L}\Big),
+\label{eq:washout}
+\end{equation}
+to be solved with eq.~(\ref{eq:boltz}). We use the symmetric-phase target $\tfrac{28}{79}$; the broken-phase correction near freeze-out is of order ten percent. The system is linear in the sources, so $N_B^{\rm fin}=\eta_B\epsilon_BN_\phi^{\rm tot}$ for $\epsilon_L=0$ and $N_B^{\rm fin}=-\eta_L\epsilon_LN_\phi^{\rm tot}$ for $\epsilon_B=0$, with $\eta_{B,L}$ depending only on $T_R$ (figure~\ref{fig:eff}).
+
+\begin{figure}[h]\centering
+\includegraphics[width=0.62\textwidth]{fig_eff.png}
+\caption{Conversion efficiencies. Curves: decay-bath closed forms (\ref{eq:etaL}) for $T_R\le30$ GeV. Open squares and circles: numerical solution of eq.~(\ref{eq:washout}) from the full history started at $H=m$, with $c_\Gamma=1$; they follow the closed forms for $T_R\gtrsim3$ GeV and exceed them for lighter moduli, where freeze-out occurs in the pre-existing bath. Baryon-violating decays survive for $T_R\lesssim30$ GeV; lepton asymmetries are converted only if an appreciable fraction of the decays occurs while sphalerons are in equilibrium.}
+\label{fig:eff}\end{figure}
+
+\paragraph{Closed forms.} For $T_R\ll T_*$ the fraction of the modulus energy that has decayed by $t=2/3H$ is $\Gamma t=\tfrac23\Gamma/H$. Lepton number produced before sphaleron freeze-out is converted with coefficient $28/79$, and all later decays leave $B$ untouched. Using eqs.~(\ref{eq:TR}) and (\ref{eq:Hss}), $\Gamma/H=\tfrac{2g_R}{5g_*}(T_R/T)^4$, so
+\begin{equation}
+\eta_L\simeq\frac{28}{79}\cdot\frac23\frac{\Gamma}{H(T_*)}=\frac{28}{79}\,\frac{4}{15}\,\frac{g_R}{g_*}\left(\frac{T_R}{T_*}\right)^4,\qquad
+\eta_B\simeq1-\frac{51}{79}\cdot\frac23\frac{\Gamma}{H(T_*)}.
+\label{eq:etaL}
+\end{equation}
+Here $T_*=T_*(T_R)$ is the lower edge of the window from table~\ref{tab:window}; with it, eq.~(\ref{eq:etaL}) gives $1.7\times10^{-18}$, $1.5\times10^{-10}$, $2.0\times10^{-6}$ at $T_R=18$ MeV, 1 GeV, 10 GeV, within $9$--$12\%$ of the decay-bath numerical solution. (Using the radiation-domination value $T_*=131.7$ GeV overestimates $\eta_L$ by up to a factor 2.) These are decay-bath values, valid for $T_R\gtrsim1.6$ GeV where $T_\times>T_*$; for lighter moduli with $c_\Gamma=1$ the sphaleron freeze-out occurs in the pre-existing bath, where $H$ is below the steady-state value, and the full history gives larger but still negligible values, $|\eta_L|=1.4\times10^{-13}$, $1.2\times10^{-12}$, $2.3\times10^{-11}$ at $T_R=18$ MeV, 56 MeV, 0.2 GeV (figure~\ref{fig:eff}). Numerically $\eta_B=1$ to better than $10^{-3}$ for $T_R\lesssim30$ GeV, falling to $0.96$ at 100 GeV and $0.40$ at 300 GeV; $\eta_L\simeq1.4\times10^{-10}(T_R/{\rm GeV})^{4.1}$ for 1--10 GeV, reaching $0.02$ at 100 GeV and $0.33$ at 300 GeV. Leptogenesis from modulus decay therefore needs $T_R\gtrsim100$--$300$ GeV; for $T_R\lesssim30$ GeV the sphalerons are spectators. Multiplying eq.~(\ref{eq:etaL}) by the decay yield $\epsilon\kappa_YT_R/m$ gives $Y_B\propto\epsilon\,T_R^5/(T_*^4m)$, the scaling found for non-thermal leptogenesis in \cite{Garcia}.
+
+\section{Axion-driven sources}\label{sec:axion}
+
+Let $\theta^i=a^i/f$ have kinetic term $\tfrac12G_{ij}\dot\theta^i\dot\theta^j$ and couple through $\mathcal L\supset\frac{g^2}{32\pi^2}c_i\theta^iW\tilde W$ with constant $c_i$. In string compactifications $c_i=k_i$ are the integers in $f_W=k_iT^i$. Since $\frac{g^2}{32\pi^2}W\tilde W=\partial_\mu K^\mu$,
+\begin{equation}
+\mu_{\rm CS}=\frac{d}{dt}(c_i\theta^i)=c_i\dot\theta^i.
+\end{equation}
+\emph{Remark (frame independence).} $c_i\theta^i$ is a scalar, so $\mu_{\rm CS}$ is unchanged by any time-dependent rotation $R(t)$ of the field-space basis: $\tilde c_\alpha\dot{\tilde\theta}^\alpha+\dot{\tilde c}_\alpha\tilde\theta^\alpha=c_i\dot\theta^i$. In particular a rotating eigenbasis, such as an avoided crossing in a thermal mass matrix, produces no chemical potential unless the axions acquire a coordinate velocity.
+
+Define $F\equiv(c_iG^{ij}c_j)^{-1/2}$, with $G^{ij}$ the inverse of $G_{ij}$; for one axion with $\theta=a/f$, $F=f/N$.
+
+\paragraph{Bound.} If sphalerons are in equilibrium at $T_{\rm gen}$ and $\rho_{\rm kin}=\tfrac12G_{ij}\dot\theta^i\dot\theta^j\le\rho_{\rm tot}=3H^2\Mpl^2$, the Cauchy--Schwarz inequality in the metric $G$ gives $|c_i\dot\theta^i|\le F^{-1}\sqrt{2\rho_{\rm kin}}$, hence
+\begin{equation}
+Y_B^{\rm gen}\le\xi\,\frac{\sqrt6\,H(T_{\rm gen})\Mpl}{F\,T_{\rm gen}}
+\;\xrightarrow{\rm RD}\;\xi\,\pi\sqrt{\frac{g_*}{15}}\frac{T_{\rm gen}}{F}\simeq\frac{3.6\ {\rm GeV}}{F},\qquad
+F\le F_{\max}=4.2\times10^{10}\ {\rm GeV}.
+\label{eq:Fmax}
+\end{equation}
+Only the sphaleron freeze-out region contributes, because $B+L$ relaxes to its equilibrium value while sphalerons are active and $B-L$ is not generated by $\mu_{\rm CS}$; thus $T_{\rm gen}=T_*(T_R)$. The bound uses no information about the source and is saturated only if the axion kinetic energy equals the total energy density (kination). In an EMDE, on the decay-bath attractor, $Y_B^{\rm fin}\propto H_{\rm EMDE}\mathcal D\propto T_R^{3}$, so an EMDE only weakens the mechanism: for $T_R\le30$ GeV the maximal yield is lower by $4.9\times10^{-3}$, $F_{\max}\to2\times10^8$ GeV. For lighter moduli the freeze-out occurs in the pre-existing bath, where $H$ is enhanced but $\mathcal D=\mathcal D_{\rm tr}\sim m/\Mpl$ is far smaller; eq.~(\ref{eq:Fmax}) is then evaluated along the full history of each explicit vacuum (table~\ref{tab:fs}). A source limited by the Hubble rate, $|c_i\dot\theta^i|\le\nu H$, gives $Y_B\le\xi\nu H/T$, which at $T=131.7$ GeV requires $\nu\gtrsim10^8$.
+
+For a single axion, with $n_\theta=f^2\dot\theta$ and $Y_\theta=n_\theta/s$, the same susceptibility gives the relation underlying axiogenesis \cite{CoHarigaya},
+\begin{equation}
+Y_B=\tfrac{12}{79}\,N\,\frac{T^2}{f^2}\,Y_\theta .
+\end{equation}
+
+\paragraph{Dark-matter-constrained version.} If the rotation ends as cold axion dark matter with conserved PQ charge, $m_aY_\theta^{\rm fin}\le\rho_{\rm DM}/s=4.4\times10^{-10}$ GeV. Baryons and axions are diluted equally, so for any EMDE history
+\begin{equation}
+\frac{f^2m_a}{N}\le\frac{(12/79)\,T_{\rm gen}^2(\rho_{\rm DM}/s)}{Y_B^{\rm obs}}=1.35\times10^4\ {\rm GeV}^3.
+\end{equation}
+For the QCD axion, $m_af\simeq5.7\times10^{-3}$ GeV$^2$ gives $f\lesssim2\times10^6N$ GeV. This is more restrictive than the values $10^7$--$10^8$ GeV quoted in the axiogenesis literature. The bound can be evaded by dissipating the rotation \cite{Asadi}, which is why eq.~(\ref{eq:Fmax}), which assumes nothing about the endpoint, is the more robust statement.
+
+\paragraph{Classification.} Let $H_*=H(T_*)$. (A) $m_a\lesssim H_*$: the field is frozen, $|\dot\theta|\lesssim H_*\theta$, and the Hubble-limited bound applies. (B) $m_a\gg H_*$, $\Gamma_a\ll H_*$: the axion oscillates and is long lived; eq.~(\ref{eq:Fmax}) applies. (C) $\Gamma_a\gg4H_*$: the oscillation is suppressed by $e^{-\Gamma_a/4H_*}$ (only $e^{-1/4}\simeq0.8$ at $\Gamma_a=H_*$) and, in the linear-decay approximation, no coherent velocity survives at freeze-out. We use (C) only as a cross-check; the exclusions below rest on eq.~(\ref{eq:Fmax}).
+
+\section{Generic bound on $T_R$ for pre-decay generation}\label{sec:generic}
+
+Let a mechanism act at $T_{\rm gen}$ with maximal chemical potential $(\mu/T)_{\max}$. Then
+\begin{equation}
+Y_B^{\rm fin}\le\mathcal D(T_R)\,\xi\,(\mu/T)_{\max},
+\end{equation}
+and
+\begin{equation}
+T_R\ge T_R^{\min}\simeq T_{\rm gen}\left[\frac{Y_B^{\rm obs}}{\mathcal C\,\xi\,(\mu/T)_{\max}}\right]^{1/5}.
+\end{equation}
+For $T_{\rm gen}=131.7$ GeV: $T_R^{\min}=6.1,\,9.6,\,15.1,\,23.9,\,37.7$ GeV for $(\mu/T)_{\max}=1,\,10^{-1},\dots,10^{-4}$. Since $T_R^{\min}\propto T_{\rm gen}$, mechanisms operating at lower temperature are less constrained; the bound applies to generation in the decay bath at the electroweak scale or above, i.e.\ for $T_{\rm gen}<T_\times$. Above $T_\times$ the dilution is the plateau (\ref{eq:Dtr}) and the requirement becomes a bound on $m/\Mpl$ that is independent of $T_{\rm gen}$ (section~\ref{sec:emde}); $T_R\gtrsim6$ GeV implies $T_\times>131.7$ GeV. In terms of the modulus mass, with $\Gamma=c_\Gamma m^3/4\pi\Mpl^2$ and $c_\Gamma=1$, $T_R\ge6.1$ GeV is $m_\Phi\gtrsim1.5\times10^7$ GeV (scaling as $c_\Gamma^{-1/3}$), about two orders of magnitude above the value $m_\Phi\gtrsim9\times10^4$ GeV required by BBN for $T_R\ge5$ MeV.
+
+\section{Application to the Large Volume Scenario}\label{sec:lvs}
+
+\subsection{Explicit vacua}
+We use the Swiss-cheese compactification on $\mathbb P^4_{[1,1,1,6,9]}$ ($h^{1,1}=2$, $\chi=-540$) \cite{BBCQ}, with
+\begin{equation}
+K=-2\ln\!\big(\mathcal V+\tfrac{\hat\xi}{2}\big),\quad\mathcal V=\gamma(\tau_b^{3/2}-\tau_s^{3/2}),\quad W=W_0+Ae^{-aT_s},
+\end{equation}
+$\gamma=1/9\sqrt2$, $\hat\xi=-\zeta(3)\chi/2(2\pi)^3g_s^{3/2}$, $W_0=|A|=1$, $g_s=0.3$ ($0.4$ for the smallest volumes), $a=2\pi/N$ treated as continuous. The exact $\mathcal N=1$ potential is minimised at high precision and the Hessian checked to be positive definite. The vacua are AdS. Adding an anti-D3 uplift $V_{\rm up}=D/\vol_K^{4/3}$, with $\vol_K$ the argument of the logarithm in $K$, tuned to a Minkowski minimum (\texttt{uplift\_check.py}; the uplifted minima are stable), raises the volume at fixed $N$ by $1.31$, leaves $m_{3/2}\propto1/\vol$ and the axion width $m^3/48\pi\Mpl^2$ unchanged, and lowers $c_m$ by a factor $0.745$, the same at the three benchmark volumes. The volume bounds set by $T_R$ or by $\mathcal D_{\rm tr}\propto m$ scale as $c_m^{2/3}$ and are therefore $18\%$ lower, and the minimal visible mass of section~\ref{sec:budget}, which scales as $m^{3/4}$, is $20\%$ lower at fixed volume; no conclusion changes. Ten vacua cover $\vol=2.5\times10^3$--$10^{16}$. They confirm $m_{3/2}\simeq\Mpl/\vol$, $m_{\tau_b}=c_m\Mpl\vol^{-3/2}$ with $c_m=1.0$--$2.1$, and $m_{\tau_s}\simeq m_\rho\simeq(17$--$78)\,m_{3/2}$; a modulus mass of $10^5$ GeV corresponds to $\vol\sim10^9$, not $10^{15}$. We take $\Gamma=c_\Gamma m^3/4\pi\Mpl^2$ with $c_\Gamma=1$ (varied between 0.3 and 8). The width to the bulk axion partner, $m^3/48\pi\Mpl^2$ \cite{CCQ}, produces dark radiation; $\Delta N_{\rm eff}<0.3$ requires $c_\Gamma\gtrsim0.9$--$1.8$ \cite{HT}.
+
+For the K3-fibred model \cite{CBQ} the fibre modulus is the lightest. With the string-loop potential of \cite{CBQ}, which is conjectural, we find $m_f=c_f\Mpl\vol^{-5/3}$ with $c_f=1.45$ for the reference loop data (0.70--3.0 under factor-of-three variations; 17 for the published TeV-scale parameter set), so $T_R\propto\Mpl\vol^{-5/2}$. For the published LV set the numerical fibre mass reproduces the analytic $m_f^2=4(1+\tfrac76R)C_2^2/\vol^{10/3}$ to fourteen digits. If heavier moduli decay earlier, additional dilution can only reduce the final asymmetry, so the bounds below hold for multi-stage histories.
+
+\begin{table}[h]\centering
+\begin{tabular}{lccc}\toprule
+Maximal $\vol$ for & $T_R\ge6.1$ GeV & $T_R\ge100$ GeV & $T_R\ge5$ MeV\\ \midrule
+Swiss-cheese & $3.8\times10^7$ & $1.1\times10^7$ & $1.1\times10^9$\\
+K3-fibred, $c_f=1.45$ & $6.6\times10^6$ & $2.1\times10^6$ & $1.4\times10^8$\\
+K3-fibred, $c_f=0.7$--$3.0$ & $4.3\times10^6$--$1.0\times10^7$ & $1.4\times10^6$--$3.3\times10^6$ & $9.0\times10^7$--$2.2\times10^8$\\ \bottomrule
+\end{tabular}
+\caption{Upper bounds on $\vol$ from pre-decay electroweak baryogenesis, decay leptogenesis, and BBN \cite{BBN,BBNb,BBNc}.}\label{tab:vol}\end{table}
+
+\subsection{Channel by channel}
+The upper bounds on $\vol$ from pre-decay electroweak baryogenesis, decay leptogenesis and BBN are collected in table~\ref{tab:vol}.
+\emph{Pre-decay electroweak baryogenesis} requires $T_R\gtrsim6$--$38$ GeV, i.e.\ $\vol\lesssim3.8\times10^7$ (Swiss-cheese) and $7\times10^6$ (K3), $m_{3/2}\gtrsim10^{10}$ GeV; these volumes satisfy $T_\times>T_{\rm gen}$, so the decay-bath law applies. For larger $\vol$ the electroweak epoch lies in the pre-existing bath and $Y_B\le\xi\mathcal D_{\rm tr}\lesssim10^{-14}$ for $\vol\ge10^8$ (table~\ref{tab:twobath}); at $\vol=10^{16}$, $T_R\simeq6\times10^{-19}$ GeV. Any asymmetry produced before the modulus oscillates, by any mechanism, survives only for $\vol\lesssim1.6\times10^6$ (section~\ref{sec:emde}).
+
+\emph{Axion-driven baryogenesis.} For $f_W=NT$ with $T$ a bulk or fibre modulus, $K_{T\bar T}=O(1)/\tau^2$ and $\alpha_W^{-1}=N\tau$, so
+\begin{equation}
+F=\frac{\kappa_F\,\alpha_W\Mpl}{4\pi},\qquad\kappa_F=2\tau\sqrt{2K_{T\bar T}}=O(1)\ (\sqrt2\ \text{for the fibre}),
+\end{equation}
+independent of $N$ and $\tau$: $F\simeq9.3\times10^{15}$ GeV, $2\times10^5$ times the bound (\ref{eq:Fmax}), even at kination. For the Standard Model on a blow-up cycle, $K_{s\bar s}\simeq3\gamma/8\sqrt{\tau_s}\vol$ and $F_s\simeq(2.3$--$4.0)\times10^{16}\,{\rm GeV}/\sqrt{\vol}$; the lower value is for the explicit vacua ($\tau_s=13.8$, $N_{\rm SM}=\alpha_W^{-1}/\tau_s=2.1$), the upper for $\alpha_W^{-1}=\tau_s\simeq25$. This satisfies (\ref{eq:Fmax}) for $\vol\gtrsim(3$--$9)\times10^{11}$, so in a radiation-dominated universe there would be room for the mechanism. In the explicit vacua, however, the relevant history is the moduli-dominated one, and eq.~(\ref{eq:Fmax}) must be evaluated along it, $Y_B^{\max}=\xi\sqrt6\,H(T_{\rm fo})\Mpl\,\mathcal D(T_{\rm fo})/(F_sT_{\rm fo})$, with $T_{\rm fo}$ the temperature at which $\lambda_{\rm sph}=H$ last holds in the full numerical solution. Table~\ref{tab:fs} shows that where the modulus has decayed before freeze-out ($\vol\lesssim5\times10^5$), $F_s\gg F_{\max}$; where it has not ($\vol\gtrsim7\times10^6$), the Hubble rate at freeze-out is enhanced by up to $10^4$ but the dilution is far larger. In all ten vacua $Y_B^{\max}\le4\times10^{-13}$, at least $200$ times below $Y_B^{\rm obs}$, the largest value occurring at $\vol\simeq7\times10^6$. The blow-up axion is also heavy, $m_\rho\simeq(17$--$78)m_{3/2}$, and decays to gauge bosons with $\Gamma_\rho\simeq\tfrac38\alpha_W^2m_\rho^3/32\pi^3F_s^2$; $\Gamma_\rho/H(T_{\rm fo})\ge1.4\times10^2$ in all ten vacua, so it is also of type (C), which we use only as a cross-check.
+
+\begin{table}[h]\centering\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{ccccccc}\toprule
+$\vol$ & $F_s$ [GeV] & $T_{\rm fo}$ [GeV] & $H(T_{\rm fo})/H_{\rm RD}(T_*)$ & $\mathcal D(T_{\rm fo})$ & $\Gamma_\rho/H(T_{\rm fo})$ & $Y_B^{\max}$\\ \midrule
+\input{tab_fs.tex}
+\end{tabular}
+\caption{Blow-up-cycle axion in the ten explicit Swiss-cheese vacua along the full numerical history ($c_\Gamma=1$): decay constant $F_s=\Mpl\sqrt{2K_{s\bar s}}/2\pi N_{\rm SM}$, sphaleron freeze-out temperature and Hubble enhancement over radiation domination, dilution at freeze-out, axion decay rate to gauge bosons relative to $H$, and $Y_B^{\max}$ from eq.~(\ref{eq:Fmax}). For $\vol\le4.8\times10^5$ the modulus has decayed before freeze-out and the history is radiation dominated.}\label{tab:fs}\end{table}
+
+\emph{Lepton-violating decays.} $\eta_L\simeq1.4\times10^{-10}(T_R/{\rm GeV})^{4.1}$, so $T_R\gtrsim100$ GeV is needed: $\vol\lesssim1.1\times10^7$.
+
+\emph{Baryon-violating decays.} With $\epsilon$ the CP-violating baryon number per decay, $Y_B=\epsilon\,\eta_B\kappa_YT_R/m$ with $\kappa_Y\simeq0.7$--$0.9$. Since $T_R/m\propto\vol^{-3/4}$, $\vol_{\max}\propto\epsilon^{4/3}$; in the explicit vacua $\vol_{\max}=3.1\times10^{12},\,7.3\times10^9,\,2.6\times10^6,\,6.5\times10^3$ for $\epsilon=1,\,10^{-2},\,10^{-4},\,10^{-6}$. BBN requires $T_R\gtrsim5$ MeV \cite{BBN,BBNb,BBNc}, i.e.\ $\vol\lesssim1.1\times10^9$ (Swiss-cheese) and $1.4\times10^8$ (K3), so the larger volumes quoted for given $\epsilon$ above are excluded by BBN even though the yield condition alone could be met, and TeV-scale LVS ($\vol\sim10^{15}$) would need $\epsilon\gg1$ even before BBN is imposed. At the BBN edge the required $\epsilon$ is $2.3\times10^{-3}$ for $c_\Gamma=1$ (it scales as $c_\Gamma^{-1/3}$ and, since $T_R$ is then fixed, does not depend on the geometry), and it falls to $5\times10^{-7}$ at the smallest volume for which the supergravity description is controlled ($\vol\simeq2.5\times10^3$, where $\eta_B=28/79$). The viable range is therefore $\vol\lesssim10^9$ and $5\times10^{-7}\lesssim\epsilon\lesssim2\times10^{-3}$. The value of $\epsilon$ is model dependent; mechanisms in which it is fixed, through the decay chain modulus $\to$ gaugino pair $\to$ $udd$, are described in \cite{IJT,KW} for KKLT-type and other stabilisation schemes; the LVS case is considered next.
+
+
+\subsection{Sequestered soft terms and the required CP asymmetry}\label{sec:seq}
+In sequestered LVS the soft terms on the Standard Model brane are suppressed relative to $m_{3/2}\sim\Mpl/\vol$ by at least $\vol^{-1/2}$ and may be as small as $\Mpl/\vol^2$; gaugino masses are of order $m_{3/2}/\vol$, and scalar masses are either comparably small or larger by $\vol^{1/2}$ \cite{BCKMQ}. For TeV soft terms \cite{BCKMQ} quotes $\vol\sim10^{6}$--$10^{7}$; the precise value depends on $W_0$ and $g_s$. For the vacua used here ($W_0=1$), $m_{\rm soft}=\Mpl/\vol^2$ lies between 10 TeV and 0.1 TeV for $1.5\times10^7\lesssim\vol\lesssim1.5\times10^8$. In this range $m_{3/2}\sim10^{10}$--$10^{11}$ GeV, $m_{\tau_b}\simeq2\times10^6$--$6\times10^7$ GeV and $T_R\simeq0.2$--$50$ GeV; explicit vacua at $\vol=1.2\times10^7$, $4.3\times10^7$, $1.6\times10^8$ have $m_{\rm soft}=\Mpl/\vol^2=18$, $1.3$, $0.1$ TeV and $T_R=87$, $4.5$, $0.26$ GeV. Then $\eta_B\simeq1$ (section~\ref{sec:boltz}) and decays to superpartners are kinematically open. Solving $Y_B=\epsilon\,\eta_B\kappa_YT_R/m$ for $\epsilon$, with $\eta_B$ and $\kappa_Y$ taken from the full numerical history, gives (figure~\ref{fig:eps})
+\begin{equation}
+\epsilon\simeq1.5\times10^{-4},\ 3.5\times10^{-4},\ 5.8\times10^{-4}\qquad\text{at }\vol=1.5\times10^7,\ 5\times10^7,\ 1.6\times10^8,
+\end{equation}
+with a minimum $\epsilon\simeq1.2\times10^{-4}$ near $\vol=1.1\times10^7$, below which $\eta_B<1$ ($T_R\gtrsim100$ GeV). The numerical $\kappa_Y$ rises from $0.72$ to $1.0$ across the QCD crossover of our approximate $g_*(T)$; for $\kappa_Y=3/4$ the last value is $7.8\times10^{-4}$.
+
+\begin{figure}[h]\centering
+\includegraphics[width=0.62\textwidth]{fig_eps.png}
+\caption{CP-violating baryon number per decay required to reproduce $Y_B^{\rm obs}$ from baryon-violating decays of the volume modulus in the explicit Swiss-cheese vacua, for $T_R\lesssim100$ GeV where $\eta_B\simeq1$.}
+\label{fig:eps}\end{figure}
+
+\paragraph{Counting.} If $N_f$ fermions of the decaying species are produced per modulus decay into the pair, and each decays to $tsb$ or $\bar t\bar s\bar b$ with CP asymmetry $\epsilon_{\rm CP}$, then $\epsilon=N_f\,\mathrm{Br}\,\epsilon_{\rm CP}$, with Br the branching ratio of the modulus to the pair. For gluinos $N_f=\tfrac43$ (two gluinos per pair, eight of the twelve gauginos); for higgsinos $N_f=2$. 
+
+\paragraph{Gauge bosons and gauginos.} The widths follow from the supergravity data of the vacua, with the formulas of \cite{KW}, the light eigenstate $\Phi$ of $G^{-1}\partial^2V$ being normalised canonically and $\delta\tau^i=v^i\phi$. The width to the massless axion of $T_b$ is $\Gamma_{aa}=g^2m^3/128\pi\Mpl^2$ with $g=\partial_\phi K_{b\bar b}/K_{b\bar b}$ and $g^2=\tfrac83$, that is $m^3/48\pi\Mpl^2$; we confirm this numerically to four digits in each vacuum. If the gauge kinetic function is $f=T_s$, as for a stack wrapping the blow-up cycle, then $\Gamma_{gg}/\Gamma_{aa}=0.03$--$0.06$ (table~\ref{tab:br}) and the gaugino mass $M_{\tilde\lambda}=F^{T_s}/2\tau_s$ exceeds $m_\Phi$ by a factor $17$--$630$, which grows as $\vol^{1/2}$; the gaugino-pair channel is closed. If $f$ does not depend on $T_b$ or $T_s$, as for D3-branes at a singularity at leading order, then $\partial_\Phi f=0$ and $\Gamma_{gg}$ and $\Gamma_{\tilde\lambda\tilde\lambda}$ vanish at tree level; the corresponding couplings arise only at loop level and from anomaly-mediated terms, which are further suppressed. In neither case is $\mathrm{Br}_{\tilde\lambda\tilde\lambda}$ of order one, so the gluino chain of \cite{KW} does not operate in LVS.
+
+\begin{table}[h]\centering
+\begin{tabular}{rcccc}\toprule
+$\vol$ & $m_\Phi$ [GeV] & $M_{\tilde\lambda}/m_\Phi$ ($f=T_s$) & $\Gamma_{gg}/\Gamma_{aa}$ ($f=T_s$) & $\Gamma_{\tilde h\tilde h}/\Gamma_{aa}$ [$z_0^2$]\\ \midrule
+$2.6\times10^{5}$ & $3.0\times10^{10}$ & 17 & 0.063 & $1.6\times10^{-3}$\\
+$3.4\times10^{6}$ & $6.0\times10^{8}$ & 54 & 0.045 & $1.5\times10^{-4}$\\
+$1.2\times10^{7}$ & $8.3\times10^{7}$ & 99 & 0.039 & $4.4\times10^{-5}$\\
+$4.5\times10^{7}$ & $1.1\times10^{7}$ & 183 & 0.034 & $1.3\times10^{-5}$\\
+$1.7\times10^{8}$ & $1.6\times10^{6}$ & 339 & 0.029 & $3.8\times10^{-6}$\\
+$6.1\times10^{8}$ & $2.1\times10^{5}$ & 630 & 0.026 & $\simeq10^{-6}$\\ \bottomrule
+\end{tabular}
+\caption{Light-modulus decay widths in the explicit Swiss-cheese vacua ($W_0=A=1$, $g_s=0.3$, no uplift), from the formulas of \cite{KW} with $N_g=12$. The last column is for $Z=z_0\hat Z$, $\hat Z\propto\vol^{-2/3}$ (the value at $6.1\times10^8$ is extrapolated).}\label{tab:br}\end{table}
+
+\paragraph{Higgs sector.} In \cite{KW} the widths to higgsinos and Higgs bosons are $\Gamma_{\tilde h\tilde h}=m_\Phi|\partial_\phi\mu|^2/4\pi$ and $\Gamma_{HH}=(|\partial_\phi m_H^2|^2+|\partial_\phi B\mu|^2)/4\pi m_\Phi$, where $\mu=(m_{3/2}Z-\bar F^{\bar m}\partial_{\bar m}Z)/\hat Z$ for a Giudice--Masiero coefficient $Z$ and matter metric $\hat Z$, and $\partial_\phi=v^k\partial_{\tau_k}$. The simplified form $\Gamma\propto m_\Phi^3|\partial Z|^2/\hat Z^2$ given there neglects terms of relative order $m_{3/2}/m_\Phi$, and does not apply to LVS, where $m_{3/2}/m_\Phi\simeq\vol^{1/2}$. For $\hat Z\propto\vol^{-2/3}$ and $Z=z_0\hat Z$ we have evaluated these expressions with the exact $F$-terms of the vacua. We find
+\begin{equation}
+\mu=-(4.0\pm0.1)\,z_0\,\frac{m_{3/2}}{\vol}\qquad(3\times10^5\lesssim\vol\lesssim2\times10^8):
+\end{equation}
+the leading terms of $m_{3/2}Z$ and $\bar F\partial Z$ cancel, because $F^{T_b}=-2\tau_bm_{3/2}$ and $\partial_{T_b}\ln\hat Z=-1/2\tau_b$, and $\mu$ is of TeV size for $\vol\sim10^7$--$10^8$ with $z_0=O(1)$. The cancellation holds as a function of $\tau_b$, and so the modulus coupling is suppressed as well: $\Gamma_{\tilde h\tilde h}/\Gamma_{aa}=(4.4\times10^{-5},\,1.3\times10^{-5},\,3.8\times10^{-6})\,z_0^2$ at $\vol=1.2\times10^7,\,4.5\times10^7,\,1.7\times10^8$. The branching ratio is $\mathrm{Br}_{\tilde h\tilde h}=\Gamma_{\tilde h\tilde h}/\Gamma_{\rm tot}$, and dark radiation bounds it (section~\ref{sec:dr}): $\mathrm{Br}_{\tilde h\tilde h}\le B_a^{\max}\Gamma_{\tilde h\tilde h}/\Gamma_{aa}\lesssim4\times10^{-6}z_0^2$, so that $z_0\gtrsim3\times10^2$--$1.4\times10^3$ would be needed for $\mathrm{Br}_{\tilde h\tilde h}\simeq0.4$. The Higgs soft masses for this matter metric are $|m_H|\simeq3.2\,m_{3/2}/\sqrt\vol$, far above the TeV scale, so a TeV-scale Higgs sector requires additional sequestering, whose effect on these couplings we do not determine. A large $\Gamma_{\tilde h\tilde h}$ requires a large $z_0$ and hence $|\mu_{\rm GM}|=4z_0m_{3/2}/\vol\gg$ TeV, with a compensating cancellation if the physical $\mu$ is to be TeV-scale (section~\ref{sec:dr}). Separately, the Higgs-scalar width is not suppressed: $\Gamma_{HH}/\Gamma_{aa}=(4.0$--$8.8)\times10^3\,z_0^2$ for $3\times10^5\lesssim\vol\lesssim2\times10^8$. The heavy doublet has $m_H=1.9$--$2.3\,m_\Phi$, so this channel is kinematically closed; but a light Higgs state whose mass$^2$ has the same derivative, as in split supersymmetry with a tuned light Higgs, would give a total width $c_\Gamma\simeq(3$--$7)\times10^2z_0^2$ rather than $O(1)$ (section~\ref{sec:pl}). Since $T_R\propto c_\Gamma^{1/2}$ and $\epsilon_{\rm req}\propto c_\Gamma^{-1/2}$ at fixed $\vol$, a Higgs channel of that size would raise $T_R$ by a factor $\sim20$ and lower the required $\epsilon$ by up to an order of magnitude. The Higgs soft masses for this metric are, however, far above the TeV scale, and we do not know the width in a consistent TeV-scale Higgs sector; we therefore keep $c_\Gamma$ as a parameter (benchmark $1$, range $0.3$--$8$) and the required asymmetries above carry this scaling. The bound of section~\ref{sec:dr} does not depend on $\Gamma_{HH}$.
+
+\paragraph{Required asymmetry.} For higgsinos $\epsilon_{\rm CP}=\epsilon/2\mathrm{Br}_{\tilde h\tilde h}$: $(0.75$--$2.9)\times10^{-4}$ for $\mathrm{Br}_{\tilde h\tilde h}=1$, $(1.9$--$7.3)\times10^{-4}$ for $0.4$, and more than $10$ for $10^{-5}$, which is impossible.
+
+\paragraph{The CP asymmetry.} We do not compute $\epsilon_{\rm CP}$ here, and the conclusions of section~\ref{sec:dr} do not depend on it: they hold for any $\epsilon_{\rm CP}\le1$. For definiteness we use two benchmarks, $\epsilon_{\rm CP}=10^{-3}$, which lies between the value $\epsilon_{\rm CP}\lesssim3\times10^{-4}$ that \cite{KW} find for gluino decay in the MSSM and the value $1.2\times10^{-2}f_2\sin2\phi_{12}$ that they give for a hidden bino decaying through a gluino loop (their Eq.~(47), with $f_2\simeq0.2$, that is about $2\times10^{-3}\sin2\phi_{12}$, for their benchmark masses), and the absolute maximum $\epsilon_{\rm CP}=1$; section~\ref{sec:budget} also gives the results for $10^{-2}$ and $3\times10^{-4}$. The hidden-sector chain of \cite{KW} is fed by the higgsino channel of the modulus (their section 5, with $c_{\tilde h\tilde h}$ up to about 10 in the $G_2$ example), which in their constructions is not subject to a dark-radiation budget; the same chain in a modulus with a light axion, as in LVS, is subject to the bound of section~\ref{sec:budget} with $N_f=2$. What the higgsino route needs, in either case, is a branching ratio $\mathrm{Br}_{\tilde h\tilde h}$ of order one, which section~\ref{sec:dr} shows to be incompatible with dark radiation unless the Giudice--Masiero coefficient is very large.
+
+\subsection{Dark radiation and the baryon asymmetry}\label{sec:dr}
+The volume modulus decays to its own axion with a width that is fixed by the geometry, $\Gamma_{aa}=m^3/48\pi\Mpl^2$ (recovered to four digits from the supergravity data of the vacua), and the hidden axions are dark radiation. Write $B_a=\Gamma_{\rm hid}/\Gamma_{\rm tot}\ge\Gamma_{aa}/\Gamma_{\rm tot}$. For instantaneous decay $\Delta N_{\rm eff}\simeq\frac{43}{7}\,(10.75/g_*(T_R))^{1/3}\,B_a/(1-B_a)$. We checked this against a Boltzmann history with a hidden fluid started at $H=m$: it holds to $4$--$13\%$ for $T_R\gtrsim2$ GeV and to $20$--$60\%$ across the QCD crossover, where our approximate $g_*(T)$ is least reliable. The limit $\Delta N_{\rm eff}\lesssim0.3$ gives $B_a\lesssim0.09,\ 0.08,\ 0.05$ at $\vol=1.2\times10^7,\ 4.5\times10^7,\ 1.7\times10^8$.
+
+\paragraph{Relation between $\epsilon$ and $\Delta N_{\rm eff}$.} Because $\Gamma_{aa}$ is universal, $\Gamma_{\rm tot}=\Gamma_{aa}/B_a$ and $T_R\propto B_a^{-1/2}$. For visible decays that produce baryon number $\epsilon_{\rm vis}$ each, $Y_B=\epsilon_{\rm vis}\,\eta_B\,\tfrac34\,T_{\rm vis}/m$ with $T_{\rm vis}=(1-B_a)^{1/4}T_R$, and therefore
+\begin{equation}\label{eq:reps}
+\epsilon_{\rm vis}^{\rm req}=\epsilon_0(\vol)\,\frac{\sqrt{B_a}}{(1-B_a)^{1/4}}\ \simeq\ \epsilon_0(\vol)\left(\frac{\Delta N_{\rm eff}}{6.1\,(10.75/g_*)^{1/3}}\right)^{1/2}\quad(B_a\ll1)
+\end{equation}
+with $\epsilon_0=4.7\times10^{-4},\ 1.1\times10^{-3},\ 2.2\times10^{-3}$ at the three volumes above. The scaling with $B_a$ holds to $8\%$ over $0.02\le B_a\le0.5$ in the full history (figure~\ref{fig:drbaryo}, left). A mechanism that supplies at most $\epsilon_{\max}$ per decay therefore implies an upper bound on $\Delta N_{\rm eff}$. For $\epsilon_{\max}=10^{-3}$ it is not restrictive below $\vol\sim10^8$ ($\Delta N_{\rm eff}\le2.8$ at $10^8$), but gives $\Delta N_{\rm eff}\lesssim0.7$ at $3\times10^8$ and $0.11$ at $10^9$; for $\epsilon_{\max}=10^{-4}$ it gives $\Delta N_{\rm eff}\lesssim0.03$--$0.008$ over $10^7\le\vol\le10^8$ (these carry the $g_*$ uncertainty above).
+
+\paragraph{Bound on any visible chain.} For a visible channel $X$, $\mathrm{Br}_X=B_a\,\Gamma_X/\Gamma_{aa}\le B_a^{\max}\,\Gamma_X/\Gamma_{aa}$. This holds whatever else the modulus decays to, since extra hidden channels only increase $B_a$ at fixed $\Gamma_{aa}/\Gamma_{\rm tot}$. A visible chain can therefore carry an order-one share of the width only if it is the dominant visible channel and $\Gamma_X\gtrsim\Gamma_{aa}/B_a^{\max}\simeq10\,\Gamma_{aa}$. For higgsinos, with two decaying fermions per modulus decay,
+\begin{equation}\label{eq:vischain}
+\epsilon_{\rm vis}\le2\,\epsilon_{\rm CP}\,\frac{\Gamma_{\tilde h\tilde h}}{\Gamma_{aa}}\,\frac{B_a}{1-B_a}\le2\,\epsilon_{\rm CP}\,\frac{\Gamma_{\tilde h\tilde h}}{\Gamma_{aa}}\,\frac{B_a^{\max}}{1-B_a^{\max}},
+\end{equation}
+which depends on the CP asymmetry only through its largest possible value. Table~\ref{tab:dr} evaluates it with $\Gamma_{\tilde h\tilde h}/\Gamma_{aa}$ from the explicit $F$-terms (section~\ref{sec:seq}). For $z_0=1$ the chain falls short of $\epsilon_{\rm req}$ by a factor $10^4$--$10^6$ for $\epsilon_{\rm CP}=10^{-3}$, and still by factors $16$--$1.2\times10^3$ if one takes the absolute maximum $\epsilon_{\rm CP}=1$; since $\epsilon_{\rm vis}\propto z_0^2$, $z_0\lesssim10$ is closed by at least two orders of magnitude for $\epsilon_{\rm CP}=10^{-3}$ (and $z_0\lesssim4$ even for $\epsilon_{\rm CP}=1$). The chain can reach $\epsilon_{\rm req}$ only for $z_0\gtrsim1.3\times10^2$--$1.1\times10^3$ ($z_0\gtrsim4$--$35$ for $\epsilon_{\rm CP}=1$), that is $|\mu_{\rm GM}|\gtrsim3\times10^5$--$8\times10^6$ GeV, with a compensating cancellation at the $10^{-3}$--$10^{-4}$ level if the physical $\mu$ is to be TeV-scale. In this corner the Giudice--Masiero contribution to the higgsino mass is far above the TeV scale, and the physical higgsino mass is TeV-scale only through the compensating cancellation.
+\begin{table}[h]\centering\small\setlength{\tabcolsep}{3pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{cccccccccc}\toprule
+$\vol$ & $m_\Phi$ [GeV] & $T_R$ [GeV] & $B_a^{\max}$ & $\epsilon_{\rm req}$ & $\epsilon_{\max}$ ($z_0{=}1$, $1.3{\times}10^{-3}$) & $\epsilon_{\max}$ ($z_0{=}1$, $\epsilon_{\rm CP}{=}1$) & $\Gamma_{\tilde h\tilde h}/\Gamma_{aa}$ ($z_0{=}1$) & $z_{0,\min}$ ($1.3{\times}10^{-3}$) & $z_{0,\min}$ ($\epsilon_{\rm CP}{=}1$)\\ \midrule
+\input{tab_dr.tex}\end{tabular}}
+\caption{Higgsino chain in the sequestered-LVS window with $\Delta N_{\rm eff}\le0.3$ ($B_a=B_a^{\max}$ is the most favourable case, since $\epsilon_{\rm vis}^{\max}/\epsilon_{\rm req}\propto\sqrt{B_a}(1-B_a)^{-3/4}$ increases with $B_a$ in this range). $\epsilon_{\rm req}$ is the baryon number per visible decay from the full history; $\epsilon_{\max}$ the bound above at $z_0=1$ for $\epsilon_{\rm CP}=10^{-3}$ and $1$; $z_{0,\min}$ the Giudice--Masiero coefficient at which the bound reaches $\epsilon_{\rm req}$.}\label{tab:dr}\end{table}
+\begin{figure}[h]\centering\includegraphics[width=0.98\textwidth]{fig_drbaryo.png}
+\caption{Left: baryon number per visible decay required for $Y_B=Y_B^{\rm obs}$ as a function of the dark radiation $\Delta N_{\rm eff}$, at four volumes, from the full history; the slope is $1/2$. The dotted line is $2\epsilon_{\rm CP}$ for $\epsilon_{\rm CP}=10^{-3}$, the largest value the higgsino chain can supply at $\mathrm{Br}=1$. Right: required $\epsilon$ at $\Delta N_{\rm eff}=0.3$ (squares) and the higgsino-chain bound (Eq.\ above) for $z_0=1,\,10$ and $\epsilon_{\rm CP}=10^{-3}$, and for $z_0=1$, $\epsilon_{\rm CP}=1$.}\label{fig:drbaryo}\end{figure}
+The structure is that of the LVS dark-radiation problem itself. In the no-scale structure the hidden-axion coupling is the unsuppressed geometric one, while the visible couplings of the volume modulus are suppressed by cancellations ($F^{T_b}=-2\tau_bm_{3/2}$, $\partial_{T_b}\ln\hat Z=-1/2\tau_b$) that leave $\Gamma_{\tilde h\tilde h}/\Gamma_{aa}\sim10^{-5}z_0^2$. Avoiding dark radiation requires a visible width of at least $10\,\Gamma_{aa}$, and baryogenesis through a visible chain requires that same width to be carried by the chain. We have shown this for the higgsino chain and for gauge bosons ($\Gamma_{gg}/\Gamma_{aa}=0.03$--$0.04$); section~\ref{sec:pl} extends it to the gaugino and scalar channels of a sequestered split-supersymmetry spectrum. The bound assumes the Giudice--Masiero $\mu$-term with $\hat Z\propto\vol^{-2/3}$ of section~\ref{sec:seq}; other matter metrics change $\Gamma_{\tilde h\tilde h}/\Gamma_{aa}$.
+
+\subsection{The dark-radiation budget beyond LVS}\label{sec:budget}
+The argument of section~\ref{sec:dr} uses only two properties of the light modulus, and both hold more generally than in the explicit vacua. Take a modulus $T=\tau+i\theta$ with $K=-n\ln(T+\bar T)$, whose axion $\theta$ stays light. Canonical normalisation gives the coupling $-\sqrt{2/n}\,(\phi/\Mpl)(\partial a)^2$, hence
+\begin{equation}
+\Gamma_{aa}=\frac{m^3}{16\pi n\,\Mpl^2},
+\label{eq:gaan}
+\end{equation}
+which is $m^3/48\pi\Mpl^2$ for the volume modulus ($n=3$) and is three and one and a half times larger for $n=1,2$; this is the width of \cite{KW,HNT} written for this K\"ahler potential. The width is geometric: it does not depend on the matter sector. Let $B_a=\Gamma_{aa}/\Gamma_{\rm tot}$ and let $T_{aa}$ be the reheating temperature that a width $\Gamma_{aa}$ alone would give. Then $T_R=T_{aa}/\sqrt{B_a}$, and for a visible channel $X$ with $N_f$ decaying fermions per decay and CP asymmetry $\epsilon_{\rm CP}$ the baryon yield is
+\begin{equation}
+Y_B=\tfrac34\,\eta_B\,N_f\,\epsilon_{\rm CP}\,\frac{T_{aa}}{m}\,\frac{\Gamma_X}{\Gamma_{aa}}\,\frac{\sqrt{B_a}}{(1-B_a)^{3/4}}\ \le\ \tfrac34\,\eta_B\,N_f\,\epsilon_{\rm CP}\,\frac{T_{aa}}{m}\,\frac{\Gamma_X}{\Gamma_{aa}}\,\frac{\sqrt{B_a^{\max}}}{(1-B_a^{\max})^{3/4}},
+\label{eq:budget}
+\end{equation}
+where $T_{aa}/m\propto(m/\Mpl)^{1/2}n^{-1/2}$ is fixed by the geometry and $B_a^{\max}$ by $\Delta N_{\rm eff}$. Equation~(\ref{eq:budget}) is eq.~(\ref{eq:vischain}) written for the yield. It says that the asymmetry the modulus can produce is set by the single ratio $\Gamma_X/\Gamma_{aa}$: the visible chain has to compete with the geometric axion width, and no choice of the decay mechanism removes this. Solving for the ratio, with the required $\epsilon$ of eq.~(\ref{eq:reps}) at $B_a=B_a^{\max}$ (where it is smallest),
+\begin{equation}
+\frac{\Gamma_X}{\Gamma_{aa}}\ \ge\ R_{\min}\equiv\frac{\epsilon_{\rm req}(1-B_a^{\max})}{N_f\,\epsilon_{\rm CP}\,B_a^{\max}} .
+\label{eq:rmin}
+\end{equation}
+For $N_f=2$ this is $R_{\min}=7.3\times10^{-4},\,1.9\times10^{-3},\,4.5\times10^{-3}$ at $\vol=1.2\times10^7,\,4.5\times10^7,\,1.7\times10^8$ for $\epsilon_{\rm CP}=1$, and a factor $10^3$ larger for $\epsilon_{\rm CP}=10^{-3}$. In LVS the visible widths are suppressed by the no-scale cancellations to $\Gamma_{\tilde h\tilde h}/\Gamma_{aa}\sim10^{-5}z_0^2$, so the required ratio is reached only for $z_0\gtrsim4$--$35$ even at $\epsilon_{\rm CP}=1$.
+
+\paragraph{A bound that does not depend on the matter metric.} Equation~(\ref{eq:rmin}) can be turned into a statement about the visible sector that does not use $\hat Z$ or the Giudice--Masiero mechanism. A fermion pair of mass $M_X$ is produced through the coupling $\partial_\phi M_X$, with width $\Gamma_X=m|\partial_\phi M_X|^2/4\pi$, and so
+\begin{equation}
+\frac{\Gamma_X}{\Gamma_{aa}}=12\,\kappa_X^2\Big(\frac{M_X}{m}\Big)^2,\qquad \kappa_X\equiv\Mpl\frac{|\partial_\phi M_X|}{M_X},
+\label{eq:kappaX}
+\end{equation}
+which is the first formula of eq.~(\ref{eq:power}) for a mass that scales as a power of $\vol$ ($\kappa_X=\sqrt6$ for $M_X\propto\vol^{-2}$). Baryogenesis through the pair therefore requires
+\begin{equation}
+\frac{M_X}{m}\ \ge\ \sqrt{\frac{R_{\min}}{12\,\kappa_X^2}}\qquad\text{or equivalently}\qquad \kappa_X\ \ge\ \kappa_{\min}\equiv\sqrt{\frac{R_{\min}}{12}}\,\frac{m}{M_X}.
+\label{eq:Mmin}
+\end{equation}
+For the three volumes of table~\ref{tab:mbound}: with the power-law sensitivity $\kappa_X=\sqrt6$ the pair mass must be at least $3\times10^{-3}\,m$ for $\epsilon_{\rm CP}=1$, $3\times10^{-2}\,m$ for $10^{-2}$ and $0.1\,m$ for $10^{-3}$, which is $10^4$--$3\times10^5$ GeV, $10^5$--$3\times10^6$ GeV and $4\times10^5$--$8\times10^6$ GeV (and $7\times10^5$--$2\times10^7$ GeV for $3\times10^{-4}$), far above the TeV scale; and a TeV-scale pair would need $\kappa_X\ge30$--$640$ even at $\epsilon_{\rm CP}=1$. A large $\kappa_X$ at small $M_X$ means that $M_X$ is the difference of modulus-dependent terms much larger than itself, so $\kappa_{\min}/\sqrt6=12$--$260$ is the degree of cancellation required (and $30$ times more for $\epsilon_{\rm CP}=10^{-3}$). The explicit calculation of section~\ref{sec:lvs} is the case $\kappa_\mu=2.5$, $\mu=4z_0m_{3/2}/\vol$: eq.~(\ref{eq:kappaX}) with the exact $\mu$ and $m$ gives $4.4\times10^{-5}z_0^2$, $1.3\times10^{-5}z_0^2$ and $3.8\times10^{-6}z_0^2$ at $\vol=1.2\times10^7$, $4.5\times10^7$ and $1.7\times10^8$, against $4.4\times10^{-5}z_0^2$, $1.3\times10^{-5}z_0^2$ and $3.8\times10^{-6}z_0^2$ computed from the exact F-terms. The conclusion that a TeV-scale higgsino cannot supply the asymmetry therefore does not rest on the choice $\hat Z\propto\vol^{-2/3}$, whose Higgs soft masses are above the TeV scale (section~\ref{sec:lvs}); it needs only that the visible mass is small compared with $m$ and has no sensitivity to the modulus beyond that of order one. For a mass that scales as $M_X\propto\vol^{-p}$ the sensitivity is $\kappa_X=\sqrt{3/2}\,p$, so a TeV-scale pair needs $p\gtrsim30$--$640$ at $\epsilon_{\rm CP}=1$, against $p=2$ for the sequestered scalings of section~\ref{sec:pl}; the same holds for the gaugino mass, whose explicit derivative $\partial_\phi M_{1/2}$ we have not computed, since an $O(1)$ change in its exponent cannot close a gap of this size. It does not exclude a heavy higgsino with $M_X\gtrsim10^{4}$--$10^{6}$ GeV; this is a corner of parameter space with high-scale supersymmetry and not a TeV-scale one.
+\begin{table}[h]\centering
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccccc}\toprule
+$\vol$ & $m$ [GeV] & $R_{\min}$ ($\epsilon_{\rm CP}=1$) & $M_{X,\min}$ [GeV] ($\epsilon_{\rm CP}=1$) & $M_{X,\min}$ [GeV] ($10^{-3}$) & $\kappa_{\min}$ (1 TeV) & $\kappa_{\min}$ (100 TeV)\\ \midrule
+$1.2\times10^{7}$ & $8.3\times10^{7}$ & $7.3\times10^{-4}$ & $2.6\times10^{5}$ & $8.3\times10^{6}$ & 640 & 6.4\\
+$4.5\times10^{7}$ & $1.1\times10^{7}$ & $1.9\times10^{-3}$ & $5.8\times10^{4}$ & $1.8\times10^{6}$ & 140 & 1.4\\
+$1.7\times10^{8}$ & $1.6\times10^{6}$ & $4.5\times10^{-3}$ & $1.2\times10^{4}$ & $3.9\times10^{5}$ & 30 & 0.3\\ \bottomrule
+\end{tabular}}
+\caption{Minimal visible fermion-pair mass $M_{X,\min}$ at the natural sensitivity $\kappa_X=\sqrt6$ and minimal sensitivity $\kappa_{\min}$ at fixed mass, for $N_f=2$, $\Delta N_{\rm eff}\le0.3$ (\texttt{visible\_mass\_bound.py}). The channel is open only for $M_X<m/2$.}\label{tab:mbound}
+\end{table}
+
+\paragraph{Other compactifications.} For a product Kähler potential $K=-\sum_in_i\ln(T_i+\bar T_i)$, which covers the toroidal, heterotic and STU-type structures as well as the large cycles of IIB models, let $u_i=d\ln\tau_i/d\hat\phi$ describe the light mode, normalised by $\sum_i(n_i/2)u_i^2=1$. Each massless axion $a_i$ then couples with $h_i=-2u_i$, and eq.~(\ref{eq:gaageneral}) becomes
+\begin{equation}
+\Gamma_{aa}=\frac{m^3}{32\pi\Mpl^2}\sum_{i\ \rm massless}u_i^2 .
+\label{eq:gaaproduct}
+\end{equation}
+A mode that scales all the large cycles together has $u_i^2=2/3$ and $\Gamma_{aa}=N_a\,m^3/48\pi\Mpl^2$, with $N_a$ the number of massless axions of the large cycles; this predicts $2$ for the K3 volume eigenstate, before the exact value of $2.000$ in the numerics, and $1$ for the Swiss-cheese volume mode. For a mode along a flat direction at fixed volume, eq.~(\ref{eq:gaaproduct}) gives the $5/3\to2.5$ of the K3 fibre. Writing $r=\Gamma_{aa}/(m^3/48\pi\Mpl^2)$, a single modulus with $n=1$ (the heterotic dilaton, or an STU modulus) has $r=3$, and the overall heterotic K\"ahler modulus has $r=1$ (table~\ref{tab:families}). Equation~(\ref{eq:gaaproduct}) was checked against the general expression, eq.~(\ref{eq:gaageneral}), by finite differences for random choices of $n_i$ and $u_i$ (agreement to $10^{-9}$; \texttt{product\_kahler\_width.py}); the exact K3 numbers are the independent test.
+The budget depends on $r$ weakly. At fixed $m$ and $B_a$, $T_{aa}\propto r^{1/2}$, so $\epsilon_{\rm req}$ and $R_{\min}$ scale as $r^{-1/2}$, while $\Gamma_X/\Gamma_{aa}=12\kappa_X^2(M_X/m)^2/r$ for a fixed visible width; the minimal mass of eq.~(\ref{eq:Mmin}) therefore scales as $M_{X,\min}\propto r^{1/4}$, a factor $1.2$--$1.3$ for $r=2$--$3$ and $0.8$ for $r=3/7$. The bound of table~\ref{tab:mbound} is thus the same, to this accuracy, for every geometry in table~\ref{tab:families}, provided the axion is light. We have not computed $B_a^{\max}$ or $\epsilon_{\rm req}$ separately for these geometries, which enter through $g_*$ and the thermal history only at the percent level for fixed $T_R$.
+\begin{table}[h]\centering
+\begin{tabular}{lcc}\toprule
+modulus & light axions & $r=\Gamma_{aa}/(m^3/48\pi\Mpl^2)$\\ \midrule
+LVS Swiss-cheese, volume mode & 1 & $1$ (exact)\\
+K3-fibred, volume eigenstate & 2 & $2.00$ (exact)\\
+K3-fibred, fibre mode & 2 & $2.50$ (exact)\\
+heterotic dilaton, $n=1$ & 1 & $3$\\
+heterotic overall $T$, $n=3$ & 1 & $1$\\
+STU-type modulus, $n=1$ & 1 & $3$\\
+M-theory $G_2$, single modulus, $n=7$ & 1 & $3/7$ ($^*$)\\ \bottomrule
+\end{tabular}
+\caption{Axion width of the light modulus for different geometries. ``Exact'' entries use the full K\"ahler metric of the explicit vacua; the others use eq.~(\ref{eq:gaaproduct}). ($^*$) In the known $G_2$ stabilisation schemes the axion is heavy, so the budget does not apply; the entry only shows the dependence on $n$.}\label{tab:families}
+\end{table}
+
+The scope of this statement is limited by three conditions. First, the axion must be light compared with $m$, so that it is relativistic and counts as dark radiation. In the explicit vacua $\theta_b$ does not enter $W$, and only a nonperturbative term in $T_b$ breaks its shift symmetry: an instanton with $a_b\ge2\pi$ gives $m_a\sim m_{3/2}e^{-\pi\tau_b}$, which is $10^{-4\times10^{5}}$ to $10^{-2\times10^{6}}$ eV at the three benchmark volumes, against an upper limit of $5\times10^3$--$3\times10^4$ eV from requiring the axion to be relativistic at recombination (\texttt{axion\_mass\_check.py}); a hidden gauge group with $f=T_b$ is harmless for $N_c\lesssim10^4$. Second, its coupling to the modulus must not vanish: the width of ref.~\cite{KW}, eq.~(18), $\Gamma_{aa}=K_{\varrho\varrho\bar\varrho}^2m^3/64\pi K_{\varrho\bar\varrho}^3$, which is eq.~(\ref{eq:gaan}) for $K=-n\ln(T+\bar T)$, vanishes for a canonical K\"ahler potential. Neither is satisfied in the examples of \cite{KW} (their section 3). For the type IIB (KKLT) modulus and the heterotic dilaton, which they stabilise with a nonperturbative superpotential and treat as heavy supersymmetric fields, the axion partner is expected to be heavy as well (they do not discuss it for these cases, and note that their Eq.~(18) applies only if a nearly massless axion exists). In their $G_2$ example the light field is a meson with a canonical K\"ahler potential, whose nearly massless axion has a vanishing width (their Eq.~(18)); they remark that higher-order terms in the K\"ahler potential can open this channel but that it remains suppressed. The budget therefore does not constrain those constructions; it applies to moduli with a no-scale K\"ahler potential and a light axion, as in LVS. Second, eq.~(\ref{eq:gaan}) holds when the light eigenstate runs along a single $\tau$ direction. In general, with the light canonical mode $\hat\phi$ and canonically normalised massless axions $a_a$, the interaction is $\tfrac12 h_{ab}(\hat\phi/\Mpl)\,\partial a_a\partial a_b$ with $h=N^{\rm T}(2\,\partial_{\hat\phi}K_{ab})N$ and
+\begin{equation}
+\Gamma_{aa}=\frac{m^3}{128\pi\Mpl^2}\,{\rm Tr}\,h^2 ,
+\label{eq:gaageneral}
+\end{equation}
+which reduces to eq.~(\ref{eq:gaan}) for one field. We evaluated eq.~(\ref{eq:gaageneral}) with the exact K\"ahler metric and the exact light eigenvector of the three explicit K3-fibred vacua (\texttt{k3\_axion\_width.py}). The fibre modulus moves along the flat direction $d\ln\tau_2=-\tfrac12\,d\ln\tau_1$ at fixed volume, and couples to both massless axions, $\theta_1$ with $h^2=4/3$ and $\theta_2$ with $h^2=1/3$. The result is
+\begin{equation}
+\Gamma_{aa}^{\rm fibre}=\frac{5\,m^3}{96\pi\Mpl^2}=2.5\,\Gamma_{aa}^{\rm vol},
+\end{equation}
+confirmed numerically as $2.500$, $2.497$ and $2.498$ times $m^3/48\pi\Mpl^2$ in the three vacua. The K3 volume eigenstate gives $2.00$ and not the single-field value $1.5$ for $n=2$, because the canonical volume mode is not orthogonal to the fibre direction and moves both large cycles together; this is the case treated below, and the single-field shortcut of eq.~(\ref{eq:gaan}) must not be used for mixed modes. For the fibre modulus the budget of eq.~(\ref{eq:budget}) holds with $T_{aa}$ larger by $\sqrt{2.5}$ at fixed $m$, and the dark-radiation bound is, if anything, stronger because the geometric width is larger. The script \texttt{universal\_budget.py} checks eq.~(\ref{eq:gaan}) against the stored reheating temperatures, which it reproduces with $g_*$ within the uncertainty of our approximate $g_*(T)$, and evaluates eq.~(\ref{eq:rmin}).
+
+\subsection{Power-law structure and the sequestered channels}\label{sec:pl}
+The masses into which the modulus can decay scale as powers of the volume. In the sequestered setups of \cite{AQ}, which imply a split-supersymmetry spectrum \cite{CCO}, where $F^{T_{\rm SM}}=0$ and $f=\delta S+\kappa T_{\rm SM}$, the gaugino mass $M_{1/2}=F^S/2s\propto m_{3/2}/\vol$ and the higgsino mass $\mu$ (which is proportional to $M_{1/2}$ in the local limit) both scale as $\vol^{-2}$, and the scalar masses squared $m_0^2\sim m_{3/2}M_{1/2}$ and $B\mu$ as $\vol^{-3}$. With $\phi$ canonical, $\partial_\phi\ln\vol=\sqrt{3/2}/\Mpl$, so $\partial_\phi m_f=\kappa_fm_f/\Mpl$ with $\kappa_f=\sqrt6$, and $\partial_\phi m_s^2=\kappa_sm_s^2/\Mpl$ with $\kappa_s=3\sqrt{3/2}$. The widths of ref.~\cite{KW} ($\Gamma_{ff}=m_\Phi|\partial_\phi m_f|^2/4\pi$, $\Gamma_{ss}=|\partial_\phi m_s^2|^2/4\pi m_\Phi$) then give
+\begin{equation}\label{eq:power}
+\frac{\Gamma_{ff}}{\Gamma_{aa}}=72\Big(\frac{m_f}{m_\Phi}\Big)^2=\frac{72\,c^2}{c_m^2\,\vol}\ \ \big(m_f=c\,\Mpl/\vol^2\big),\qquad
+\frac{\Gamma_{ss}}{\Gamma_{aa}}=162\Big(\frac{m_s}{m_\Phi}\Big)^4.
+\end{equation}
+The exact computation of section~\ref{sec:seq} (explicit $F$-terms of the explicit vacua) gives $\kappa_\mu=2.49$--$2.52$ and $\kappa_H=3.61$--$3.65$ at five volumes between $3\times10^5$ and $2\times10^8$, within $3\%$ of $\sqrt6$ and $3\sqrt{3/2}$: the higgsino and Higgs-scalar widths of that section are these power laws. The gaugino mass has the same structure in the local limit of \cite{AQ}, so the first formula applies to it without a separate numerical computation. This is the step that rests on the structure of \cite{AQ} and not on an explicit evaluation of $\partial_\phi M_{1/2}$, which would need the dilaton stabilisation and the dependence of the $\alpha'$ correction on $s$.
+\begin{table}[h]\centering\small
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lccc}\toprule
+$\Gamma/\Gamma_{aa}$ at $\vol=$ & $1.2\times10^7$ & $4.5\times10^7$ & $1.7\times10^8$\\ \midrule
+\input{tab_seqch.tex}\end{tabular}}
+\caption{Widths of $\Phi$ relative to the universal $\Gamma_{aa}$ in a sequestered split-supersymmetry spectrum, from the power laws above ($c_m=1.38$--$1.49$ from the explicit vacua). For $c=1$ the gaugino mass is $\Mpl/\vol^2=1.6\times10^4$, $1.2\times10^3$, $88$ GeV. The sfermion entry uses the local limit of \cite{AQ}, $m_0^2\simeq389\,(c_s-\tfrac13)\,m_\Phi^2/c_m^2$ for $\tau_s=13.9$.}\label{tab:seqch}\end{table}
+Table~\ref{tab:seqch} gives four conclusions. (i) The gaugino pair channel is suppressed by $10^{-4}$ or more for $c\lesssim10$ ($M_{1/2}\lesssim1.6\times10^5$, $1.2\times10^4$, $880$ GeV). With $\mathrm{Br}_{\lambda\lambda}\le B_a^{\max}\Gamma_{\lambda\lambda}/\Gamma_{aa}$ and $\epsilon_{\rm CP}=10^{-3}$ the chain gives $\epsilon_{\rm vis}\le5.1\times10^{-8}$, $1.4\times10^{-8}$, $2.6\times10^{-9}$ at the three volumes for $c=10$, below $\epsilon_{\rm req}$ by $3\times10^3$, $2\times10^4$, $2\times10^5$ (and by a further factor $100$ for $c=1$). For $\epsilon_{\rm CP}=1$ the chain reaches $\epsilon_{\rm req}$ only for $c\gtrsim20,\,60,\,170$, that is $M_{1/2}\gtrsim3\times10^5,\,7\times10^4,\,1.5\times10^4$ GeV, and for $\epsilon_{\rm CP}=10^{-3}$ for $c\gtrsim650,\,1.9\times10^3,\,5.4\times10^3$ ($M_{1/2}\gtrsim10^7,\,2\times10^6,\,5\times10^5$ GeV), in agreement with eq.~(\ref{eq:Mmin}) for $N_f=4/3$. (ii) The sfermion channels are closed in the generic local split case, $m_0>m_\Phi/2$ for $c_s-\tfrac13>1.4\times10^{-3}$, and negligible in the ultra-local MSSM-like case ($m_0\sim$ TeV, $\Gamma_{ss}/\Gamma_{aa}\lesssim3\times10^{-11}$). (iii) A light Higgs, with a mass$^2$ that is tuned but whose derivative is not, could give $\Gamma_{hh}/\Gamma_{aa}\sim5\times10^2$ for $c_s-\tfrac13=0.01$ ($5\times10^4$ for $0.1$), so that the visible width is dominated by a channel that carries no baryon number; then $B_a\sim2\times10^{-3}$, $\Delta N_{\rm eff}\lesssim10^{-2}$, $T_R$ is larger by $\sqrt{c_\Gamma}$ and $\epsilon_{\rm req}$ smaller by the same factor, but the chain branching falls as $\Gamma_{ff}/\Gamma_{hh}\lesssim5\times10^{-7}$ ($c=10$). (iv) The dichotomy is therefore sharp: either the light-Higgs width is large and the chain is suppressed further, or it is small and dark radiation is excessive ($B_a\to1$). In neither case does a visible chain carry the width.
+
+These statements hold for the sequestered spectra of \cite{AQ} and are conditional on the power-law structure; the light-Higgs width is an estimate, not a computation with the tuned light eigenvector, and we have not studied the variants of the uplift in which $F^S$ receives additional contributions.
+
+\subsection{Other moduli stabilisation schemes}\label{sec:cross}
+The estimate of the baryon number per decay required in the IIB, heterotic and $G_2$ constructions is due to \cite{KW}. The entropy wall does not depend on the construction, only on $m_\Phi$ and the total width, and table~\ref{tab:cross} recomputes the estimate with the formulas of this paper, extends it to LVS, and adds the dilution and conversion factors. Table~\ref{tab:cross} solves eqs.~(\ref{eq:boltz}) and (\ref{eq:washout}) from $H=m$ (section~\ref{sec:emde}) for the three classes of compactification studied in \cite{KW}, using the decay coefficients $\Gamma=c\,m^3/\Mpl^2$ listed there (IIB/KKLT: $c_{\rm tot}\simeq0.13$, $m_\Phi=10^6$--$8\times10^6$ GeV; heterotic: $c_{\rm tot}\simeq0.21$, $m_\Phi=2$--$6\times10^6$ GeV; $G_2$: $0.1\le c_{\rm tot}\le36$, $m_\Phi=6\times10^4$--$1.6\times10^5$ GeV), together with the sequestered LVS window of section~\ref{sec:seq}.
+
+\begin{table}[h]\centering\small\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lccccc}\toprule
+ & $T_R$ [GeV] & $\mathcal D(131.7\ {\rm GeV})$ & $\eta_L$ & $\epsilon_{\rm req}$ & gaugino pairs\\ \midrule
+\input{tab_cross.tex}
+\end{tabular}}
+\caption{Entropy-wall quantities in four moduli-dominated cosmologies, from the full numerical history started at $H=m$ (ranges over the corner cases of the parameters listed in the text; for LVS over $1.5\times10^7\le\vol\le1.5\times10^8$). $\epsilon_{\rm req}=Y_B^{\rm obs}/Y_\Phi$ with $Y_\Phi=\tfrac34T_R/m_\Phi$ is the baryon number per modulus decay required of baryon-violating decays. The last column states whether the modulus can decay to a gaugino pair: open in \cite{KW} for the first three, closed in LVS (section~\ref{sec:seq}).}\label{tab:cross}\end{table}
+
+In the three constructions of \cite{KW} $T_R$ lies below the $6.1$ GeV required for electroweak-scale generation before the decay, which translates into $m_\Phi\gtrsim1.1$--$1.4\times10^7$ GeV for $c_{\rm tot}\lesssim0.2$ and $2\times10^6$ GeV for $c_{\rm tot}=36$. A pre-decay asymmetry is therefore diluted by $10^{-11}$--$9\times10^{-10}$ (IIB), $2\times10^{-11}$--$4\times10^{-10}$ (heterotic) and $5\times10^{-13}$--$3\times10^{-11}$ ($G_2$). The decay-bath law (\ref{eq:D}) would give down to $10^{-26}$ for $G_2$, but there $T_\times<131.7$ GeV and the dilution is the plateau (\ref{eq:Dtr}). Lepton-violating decays are converted with $\eta_L\lesssim10^{-8}$ in these three; in the LVS window $\eta_L$ reaches $10^{-3}$ at the upper end ($T_R\simeq50$ GeV). What survives is baryon-violating decay, and the required baryon number per decay, $\epsilon_{\rm req}\sim10^{-4}$--$10^{-3}$, is the same in all four constructions. It is a property of the entropy wall, not of the stabilisation scheme. LVS differs in whether the decay chain that would supply $\epsilon$ exists: the gaugino-pair channel used in \cite{KW} is open for the first three and closed for LVS.
+
+
+\begin{table}[h]\centering\small
+\begin{tabular}{p{4.0cm}p{5.6cm}p{4.9cm}}\toprule
+Channel & Condition & $\vol$ range\\ \midrule
+Any source before the modulus oscillates & $\mathcal D_{\rm tr}Y^{\rm init}\gtrsim Y_B^{\rm obs}$, $Y^{\rm init}\lesssim10^{-2}$ & $\lesssim1.6\times10^6$\\
+Pre-decay EW baryogenesis (decay bath) & $T_R\gtrsim6$--$38$ GeV & $\lesssim(1.7$--$3.8)\times10^7$\\
+Axion velocity, bulk/fibre & $F\lesssim4\times10^{10}$ GeV & excluded ($F\simeq9\times10^{15}$)\\
+Axion velocity, blow-up & eq.~(\ref{eq:Fmax}) on the full history & excluded in all ten vacua ($Y_B^{\max}\le4\times10^{-13}$)\\
+Decay leptogenesis & $T_R\gtrsim100$--$300$ GeV & $\lesssim1.1\times10^7$\\
+$B$-violating decays & $\epsilon\,\eta_B\kappa_YT_R/m\simeq Y_B^{\rm obs}$, $T_R\ge5$ MeV & $\lesssim10^9$ for $5\times10^{-7}\lesssim\epsilon\lesssim2\times10^{-3}$\\
+$B$-violating decays, sequestered & $\epsilon\simeq(1.2$--$5.8)\times10^{-4}$; gaugino channel closed, higgsino channel suppressed or requires tuned $\mu$ & $1.5\times10^7$--$1.5\times10^8$\\
+Affleck--Dine, baryonic & see section~\ref{sec:ad} & $\lesssim2\times10^6\,\zeta$; $\lesssim3\times10^4$ in the effective theory\\ \bottomrule
+\end{tabular}
+\caption{Summary of constraints on LVS, assuming a single modulus-dominated era and no thermal inflation.}\label{tab:sum}\end{table}
+
+\section{Affleck--Dine baryogenesis}\label{sec:ad}
+
+\subsection{Setup}
+For a flat direction lifted by $W=\lambda\phi^n/(nM_*^{n-3})$,
+\begin{equation}
+V=(m_{\rm AD}^2-cH^2)|\phi|^2+\frac{\lambda^2|\phi|^{2n-2}}{M_*^{2n-6}}+\Big(\frac{(a\,m_{\rm AD}e^{i\alpha}+a_HHe^{i\alpha_H})\lambda\phi^n}{nM_*^{n-3}}+{\rm h.c.}\Big).
+\label{eq:ADV}
+\end{equation}
+For $H\gg m_{\rm AD}$ the field tracks $|\phi_0|^2=\big(\sqrt{c/(n-1)}\,HM_*^{n-3}/\lambda\big)^{2/(n-2)}$ and begins to oscillate at $H=m_{\rm AD}$, leaving a charge density $n_B=\epsilon\,m_{\rm AD}|\phi_0|^2$. The relative phase $\delta=\alpha-\alpha_H$ is the CP-violating input. The $udd$ direction has $n=6$; $LH_u$ has $n=4$. The operator scale $M_*$ is not fixed by the four-dimensional analysis; we write $M_*=\zeta\Mpl$. Section~\ref{sec:eft} shows that the result depends sharply on $\zeta$.
+
+\subsection{Yield}
+We consider $m_{\rm AD}>m_{\rm mod}$, the generic LVS ordering ($m_{\rm AD}\sim m_{3/2}$, $m_{\rm mod}/m_{3/2}\sim\vol^{-1/2}$), with inflaton oscillations until $H\simeq m_{\rm AD}$ and reheating at $T_{\rm RH}\le T_{\rm AD}$, $3m_{\rm AD}^2\Mpl^2=\tfrac{\pi^2}{30}g_*T_{\rm AD}^4$. The maximal yield is $Y_{\rm AD}=\epsilon|\phi_0|^2T_{\rm AD}/4m_{\rm AD}\Mpl^2$; for lower $T_{\rm RH}$ it is reduced by $T_{\rm RH}/T_{\rm AD}$, so what follows are upper bounds. The modulus later oscillates at $H=m_{\rm mod}$ with energy fraction $r_i$ ($\le0.025$, section~\ref{sec:emde}) and produces the dilution $\mathcal D=\tfrac43\kappa_Y(T_R/T_i)(1-r_i)/r_i$, $T_i\propto\sqrt{m_{\rm mod}\Mpl}$. For $n=6$ the dependence on $m_{\rm AD}$ cancels, and
+\begin{equation}
+Y_B\simeq1.0\,\eta\,\epsilon\,\zeta^{3/2}\sqrt{c_\Gamma}\,\frac{m_{\rm mod}}{\Mpl}\qquad(r_i=0.025,\ c=\lambda=1,\ g_*=106.75).
+\label{eq:YAD}
+\end{equation}
+The coefficient is $1.8$ for $g_R=10.75$; the dependence on $c$ and $\lambda$ is weak ($c^{1/4}\lambda^{-1/2}$), while $Y_B\propto1/r_i$, so a displacement tuned toward the minimum raises the yield (appendix~\ref{app:rob}) and $r_i=0.025$ is the generic maximal case. Because $T_R\gg T_*$ in the relevant range, $\eta=28/79$ for both baryonic and leptonic directions. For $\zeta=1$, $\epsilon=0.51$, $Y_B=Y_B^{\rm obs}$ requires $m_{\rm mod}\gtrsim1.2\times10^9$ GeV.
+
+\subsection{Charge efficiency}
+We integrate the field equations of (\ref{eq:ADV}) in a matter-dominated background ($H=2/3t$) in units $\phi=\Mpl f$, $\tau=m_{\rm AD}t$, $h=H/m_{\rm AD}$. For $h\gg1$ the equations have a scale-free attractor $f=R\,t^{-1/(n-2)}e^{i\theta_{\min}}$ with $n\theta_{\min}+\arg a_{\rm tot}=\pi$; starting on it with the exact velocity removes transients that otherwise change $\epsilon$ by a factor two. The comoving charge is normalised to $a^3m_{\rm AD}|\phi_0|^2$ at $H=m_{\rm AD}$, which defines $\epsilon$. For the benchmark $a=a_H=c=\lambda=1$, $\delta=\pi/2$ we find $|\epsilon|=0.51$ ($n=6$) and $0.69$ ($n=4$). A scan of 162 points ($c,a,a_H\in\{0.3,1,3\}$, six values of $\delta$) gives median $|\epsilon|=0.16$, 90th percentile $0.55$, maximum $1.2$. The benchmark has maximal CP phase; the median is the more representative value.
+
+\subsection{Results for $M_*=\Mpl$}
+For $m_{\rm AD}=0.1\,m_{3/2}$, $r_i=0.025$, $c_\Gamma=1$, the maximal volume for which $Y_B^{\rm obs}$ is reached is, for $\epsilon=1.2,\,0.51,\,0.16$:
+\begin{center}\begin{tabular}{lccc}\toprule
+ & $\epsilon=1.2$ & $0.51$ & $0.16$\\ \midrule
+\input{tab_ad1.tex}
+\end{tabular}\end{center}
+At $\vol=2.2\times10^6$, $m_{3/2}=1.1\times10^{12}$ GeV, $m_{\rm mod}=1.2\times10^9$ GeV and $T_R=3.9\times10^3$ GeV. The leptonic direction fails because $|\phi_0|^2$ is smaller than for $n=6$ by $0.87\sqrt{m_{\rm AD}/\Mpl}\sim10^{-4}$--$10^{-3}$. If the soft terms are sequestered below the modulus mass ($m_{\rm AD}<m_{\rm mod}$), the yield is $\propto T_R/\sqrt{m_{\rm AD}\Mpl}$ and the window extends to $\vol\sim10^7$ for $m_{\rm AD}/m_{\rm mod}\sim10^{-6}$.
+
+\subsection{Consistency of the effective theory}\label{sec:eft}
+In LVS the string and Kaluza--Klein scales are $M_s\simeq g_s^{1/4}\Mpl/\sqrt{4\pi\vol}$ and $M_{\rm KK}\sim\Mpl\vol^{-2/3}$; at $\vol=2.2\times10^6$, $M_s\approx3\times10^{14}$ GeV and $M_{\rm KK}\approx1\times10^{14}$ GeV (up to $O(1)$ convention-dependent factors). With $m_{\rm AD}=0.1\,m_{3/2}$,
+\begin{equation}
+\frac{T_{\rm AD}}{M_s}\simeq0.8,\qquad
+\frac{|\phi_0|}{M_s}\simeq2.2\,\vol^{1/4}\,\zeta^{3/4}\qquad(n=6).
+\end{equation}
+The reheating temperature at which eq.~(\ref{eq:YAD}) is saturated lies at the string scale for every $\vol$, and for $\zeta=1$ the flat direction is displaced to $\approx85\,M_s$ at $\vol=2.2\times10^6$. The four-dimensional analysis is then outside its range of validity. The charge efficiency $\epsilon$ is independent of $\zeta$, since $\zeta$ can be absorbed into $\lambda$ in eq.~(\ref{eq:ADV}); $\zeta$ enters only through $|\phi_0|^2\propto\zeta^{3/2}$. Evaluating the full yield, eq.~(\ref{eq:YAD}) without the approximations of the coefficient, in the explicit vacua (and in the K3 vacua with the fibre modulus) gives table~\ref{tab:adzeta}. The tables are generated by the same code; eq.~(\ref{eq:YAD}) reproduces the $\zeta=1$ entries to within $5\%$, and $\vol_{\max}\propto\zeta$ to within $15\%$. Three prescriptions for $M_*$ are of interest: $\zeta=1$; $M_*$ chosen so that $|\phi_0|=M_s$; and $M_*=M_s$.
+
+\paragraph{Scaling.} The last prescription is the natural one if the lifting operator is generated at the string scale, $\zeta_s\equiv M_s/\Mpl=0.21\,\vol^{-1/2}$. Since $Y_B\propto m_{\tau_b}\,\zeta^{3/2}$ at fixed $\epsilon$ (eq.~(\ref{eq:YAD})) and $m_{\tau_b}\propto\vol^{-3/2}$, the baseline yield obeys
+\begin{equation}
+\frac{Y_B}{Y_B^{\rm obs}}\simeq0.4\left(\frac{\vol}{10^{4}}\right)^{-9/4}\left(\frac{\zeta}{\zeta_s}\right)^{3/2}\qquad(\epsilon=0.51,\ \text{Swiss-cheese}),
+\end{equation}
+which reproduces the $M_*=M_s$ column of table~\ref{tab:adzeta} ($\vol_{\max}\simeq6.7\times10^3$). Equivalently, the window $\vol\lesssim2\times10^6$ at $\zeta=1$ requires the sixth-order coefficient to be smaller than its natural size $M_s^{-3}$ by $(M_s/\Mpl)^3\sim10^{-10}$--$10^{-12}$. The relation $T_{\rm AD}\simeq0.8M_s$ is a consequence of $m_{3/2}\Mpl=4\pi g_s^{-1/2}M_s^2$ in LVS. Restricting $T_{\rm RH}\le M_{\rm KK}$, so that Kaluza--Klein modes are not excited, reduces the yield further by $T_{\rm RH}/T_{\rm AD}$, a factor of order $0.2$--$1$ depending on the convention for $M_{\rm KK}$ and on $\vol$; the conclusions are unchanged.
+
+\begin{table}[h]\centering\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lcccccc}\toprule
+ & \multicolumn{3}{c}{Swiss-cheese} & \multicolumn{3}{c}{K3-fibred}\\
+$\epsilon$ & 1.2 & 0.51 & 0.16 & 1.2 & 0.51 & 0.16\\ \midrule
+\input{tab_adzeta.tex}
+\end{tabular}
+\caption{Maximal volume for baryonic Affleck--Dine baryogenesis ($n=6$, $m_{\rm AD}=0.1\,m_{3/2}$, $c_\Gamma=1$, $r_i=0.025$) as a function of the operator scale and the charge efficiency.}\label{tab:adzeta}\end{table}
+
+Within the effective theory the maximal volume is $\vol\simeq3\times10^4$ (Swiss-cheese) and $1\times10^4$ (K3-fibred) for $\epsilon=0.51$ ($1.6$--$4.4\times10^4$ and $0.7$--$1.7\times10^4$ over the range of $\epsilon$), and for $M_*=M_s$ it is $7\times10^3$ and $3\times10^3$, where the large-volume expansion is no longer under control.
+
+\begin{figure}[h]\centering
+\includegraphics[width=0.6\textwidth]{fig_admap.png}
+\caption{Baryonic Affleck--Dine baryogenesis in the plane of volume and operator scale $\zeta=M_*/\Mpl$. The observed asymmetry is reached above the blue line (Swiss-cheese, $\epsilon=0.51$; band: $\epsilon=0.16$--$1.2$) or the orange line (K3-fibred); the effective theory is valid below the red line, $|\phi_0|=M_s$. The dashed line is $M_*=M_s$.}
+\label{fig:admap}\end{figure}
+The allowed region is shown in figure~\ref{fig:admap}. Several further effects bear on the analysis: (i) the blow-up modulus and its axion have $m\simeq(17$--$78)m_{3/2}\gg m_{\rm AD}$, so they begin to oscillate before $H=m_{\rm AD}$ and decay at $H\sim10^4$ GeV, long after, and may dominate the energy density across the epoch in which the flat direction is displaced; Case~I assumes inflaton-driven expansion. (ii) The condensate can fragment into Q-balls; this changes the dynamics but not the total charge. (iii) With $m_{\rm AD}\gtrsim10^9$ GeV the low-energy theory is not supersymmetric and dark matter must be supplied separately. (iv) The sequestered case is more favourable, since $|\phi_0|\propto m_{\rm AD}^{1/4}$, but the analysis of Hubble-induced terms during modulus domination is beyond the scope of this paper.
+
+The conclusion is that baryonic Affleck--Dine baryogenesis with gravity-mediated soft terms does not give a controlled window in LVS at large volume; it is possible at $\vol\lesssim3\times10^4$ (K3: $10^4$) or with sequestered soft terms. Affleck--Dine baryogenesis in LVS was studied in \cite{HKT1}, who find that it can generate the asymmetry (with or without an enhanced inflaton coupling, and with Q-ball formation); we have not reproduced their treatment of the dilution and of Q-balls, and the comparison with the effective-theory analysis above remains to be made. The present analysis concerns the case in which the modulus itself dilutes the asymmetry, as in \cite{KN,KSWY}. Affleck--Dine baryogenesis in sequestered type IIB models, with split supersymmetry and the lightest modulus as the final reheater, was analysed in \cite{ACM}, who find the observed asymmetry for field displacements of order $0.1\,\Mpl$. We have not reproduced their analysis. For $\vol\sim10^7$ a displacement of $0.1\,\Mpl$ is about $10^3\,M_s$ (with $M_s=0.21\,\Mpl/\sqrt{\vol}$ as above), so the field-range question that we raise for the gravity-mediated case applies to it as well; whether the effective theory of a sequestered visible sector extends to such field values is the point at issue and is not settled here.
+
+\section{Discussion}
+The constraints on LVS are summarised in table~\ref{tab:sum}.
+
+
+Within the assumptions stated (a single modulus-dominated era, no thermal inflation), electroweak-scale baryogenesis before the decay, axion-velocity mechanisms with bulk, fibre or blow-up axions, and leptogenesis from modulus decay are excluded in LVS at the volumes that give TeV-scale supersymmetry, and any asymmetry produced before the modulus oscillates, by any mechanism, survives only for $\vol\lesssim1.6\times10^6$ (generic initial conditions; appendix~\ref{app:rob}). What survives is baryon-violating modulus decay. The requirement, $10^{-4}$--$10^{-3}$ baryons per decay, was established for the IIB, heterotic and $G_2$ constructions in \cite{KW}; it follows from the entropy wall and holds in LVS as well (table~\ref{tab:cross}). With BBN imposed, the baryon-violating channel is viable in LVS only for $\vol\lesssim10^9$, with $5\times10^{-7}\lesssim\epsilon\lesssim2\times10^{-3}$. The gaugino channel that supplies it in those constructions is closed in LVS: kinematically for $f=T_s$, and by the no-scale power law $\Gamma_{\lambda\lambda}/\Gamma_{aa}=72c^2/(c_m^2\vol)$, which is $\lesssim3\times10^{-4}$ for a sequestered gaugino mass $M_{1/2}=c\Mpl/\vol^2$ with $c\lesssim10$ (section~\ref{sec:pl}). The higgsino channel is closed by dark radiation for $z_0\lesssim10$: the hidden-axion width is universal, so $\mathrm{Br}_{\tilde h\tilde h}\le B_a^{\max}\Gamma_{\tilde h\tilde h}/\Gamma_{aa}$, and the baryon number per decay is $10^{4}$--$10^{6}$ below the requirement for $\epsilon_{\rm CP}=10^{-3}$, and still $16$--$10^3$ below for $\epsilon_{\rm CP}=1$ (section~\ref{sec:dr}). It can work only for $z_0\gtrsim10^2$--$10^3$ with a compensating cancellation in $\mu$; in general a visible pair needs a mass above the bound of section~\ref{sec:budget}, or a cancellation of the size given there. The required baryon number per decay scales as $\sqrt{\Delta N_{\rm eff}}$, so the baryon asymmetry and dark radiation are one problem in LVS. Affleck--Dine baryogenesis has a controlled regime only at small volume or with sequestered soft terms. The sphaleron results of section~\ref{sec:sph} apply to any modulus-dominated cosmology.
+
+\paragraph{Robustness.} The least constrained inputs are the total width, through $c_\Gamma$, and the initial energy fraction $r_i$. Appendix~\ref{app:rob} varies them over $c_\Gamma=0.3$--$550$ and $r_i=2.5\times10^{-4}$--$0.025$. The exclusion of axion-driven baryogenesis, $Y_B^{\max}\le4.3\times10^{-13}$ in all ten vacua, and the existence of the two baths, the decay-bath law and the closed forms are unchanged. The volume limits from the plateau (pre-oscillation asymmetries, Affleck--Dine) and from $T_R^{\min}$ scale as stated there and are for generic initial conditions; their largest values in the table, $\simeq5\times10^8$ for the most extreme combination, remain far below the $\vol\sim10^{15}$ of TeV-scale gravitino masses, so the conclusion that LVS with a TeV gravitino mass has no baryogenesis in a standard moduli-dominated history is not sensitive to them.
+
+\paragraph{Limitations.} (1) The lattice parametrisation is discontinuous at $T_c$ and $c$ is calibrated; efficiencies are uncertain at $O(1)$ through $c$, though the exponent in $\eta_L\propto T_R^4$ is robust. (2) $g_*(T)$ is approximated near the QCD crossover. (3) The Swiss-cheese vacua are AdS and use $W_0=A=1$ (an uplift to Minkowski space lowers $c_m$ by $0.745$ and leaves $\Gamma_{aa}$ unchanged, section~\ref{sec:lvs}); $c_\Gamma$ is a parameter, and varying it over $[0.3,8]$ changes $\vol_{\max}$ by a factor $\lesssim2$ and $\epsilon_{\rm req}$ by $c_\Gamma^{-1/2}$ (the Higgs-boson channel of section~\ref{sec:seq} could make $c_\Gamma$ much larger, which would lower $\epsilon_{\rm req}$ accordingly). (4) The K3 loop potential is conjectural \cite{CBQ}; variations in the loop data change $\vol_{\max}$ by a factor $\lesssim4$. (5) All bounds assume that the lightest modulus dominates (section~\ref{sec:emde}) and, for statements about the pre-existing bath, that the inflaton has reheated the universe above $T_i$ before the modulus starts to oscillate. The initial energy is bounded by the LVS barrier, $r_i\le0.025$ (section~\ref{sec:emde}), but a displacement tuned toward the minimum has smaller $r_i$ and a weaker dilution, $\mathcal D_{\rm tr}\propto1/r_i$; this relaxes the pre-oscillation and Affleck--Dine limits by $r_i^{-2/3}$ and $r_i^{-4/9}$ respectively (appendix~\ref{app:rob}), and the generic case is what we quote. (6) The kinetic bound assumes Chern--Simons-driven baryogenesis; non-sphaleron axion mechanisms are not constrained. (7) $\epsilon$ for baryon-violating decays and the string-theoretic origin of the $A$-terms are not derived. (8) The Higgs-sector couplings depend on the matter Kähler metric $\hat Z$, which we take $\propto\vol^{-2/3}$; the Higgs soft masses for this choice are far above the TeV scale; the bound of section~\ref{sec:budget} on the visible mass does not depend on this choice. (9) The sequestered gaugino width rests on the no-scale power-law structure of \cite{AQ}, checked exactly for $\mu$ and $m_H^2$ (section~\ref{sec:pl}) but not by an explicit computation of $\partial_\phi M_{1/2}$, which the bound of section~\ref{sec:budget} makes unnecessary unless the exponent of $M_{1/2}$ in $\vol$ exceeds $p\sim30$; the light-Higgs width is estimated and not computed with the tuned light eigenvector; and for $f=T_s$ the gaugino channel is kinematically closed. (10) The bound of section~\ref{sec:dr} assumes $\Gamma_{aa}=m^3/48\pi\Mpl^2$ is the only hidden channel that matters, $\Delta N_{\rm eff}\lesssim0.3$, and a Giudice--Masiero $\mu$-term with $\hat Z\propto\vol^{-2/3}$.
+
+\paragraph{Data and code.} All numerical results are generated by the code of \cite{code} (MIT licence), which contains the intermediate data and the \LaTeX\ source; \texttt{make\_all.sh} regenerates every table and figure of this paper from the stored vacua, \texttt{test\_twobath.py} checks the closed forms of section~\ref{sec:emde}, the efficiencies and the Affleck--Dine scaling against the numerical solutions, and \texttt{universal\_budget.py}, \texttt{visible\_mass\_bound.py}, \texttt{product\_kahler\_width.py} and \texttt{k3\_axion\_width.py} evaluate the results of section~\ref{sec:budget}. The inputs are the lattice rate \cite{DRT14}, the K3 parameter sets \cite{CBQ} and $Y_B^{\rm obs}$.
+
+\appendix
+\section{Dilution coefficient}
+Let the sudden-decay entropy be $S_{\rm fin}=\tfrac{2\pi^2}{45}g_RT_R^3a_d^3$, with $\rho_\phi(a_d)=3\Mpl^2\Gamma^2$. Since $\rho_\phi\propto H^2$ and $\rho_\phi\propto a^{-3}$, $a_d^3/a_{\rm gen}^3=H_{\rm gen}^2/\Gamma^2$, with $H_{\rm gen}$ from eq.~(\ref{eq:Hss}). Hence
+\begin{equation}
+\mathcal D=\frac{g_*}{g_R}\Big(\frac{T_{\rm gen}}{T_R}\Big)^3\Big(\frac{\Gamma}{H_{\rm gen}}\Big)^2,\qquad
+\frac{\Gamma}{H_{\rm gen}}=\frac{b}{\kappa}\Big(\frac{T_R}{T_{\rm gen}}\Big)^4,\qquad \frac b\kappa=\frac{36\,b^2}{\pi^2g_*}=0.4\,\frac{g_R}{g_*},
+\end{equation}
+with $b=\sqrt{\pi^2g_R/90}$. Therefore $\mathcal D=0.16\,(g_R/g_*)(T_R/T_{\rm gen})^5$, which is eq.~(\ref{eq:D}). The same ratio gives $\Gamma/H(T)=\tfrac{2g_R}{5g_*}(T_R/T)^4$ used in section~\ref{sec:boltz}.
+
+For general $\kappa_Y\equiv\rho_{\phi,i}a_i^3/(S_{\rm fin}T_R)$ the same steps give $\mathcal C=\tfrac{16}{75}\kappa_Yg_R/g_*$. On the attractor $\rho_\phi\simeq3\Mpl^2H^2$ and $\rho_R=\tfrac65\Gamma\Mpl^2H$, so $S/(\rho_\phi a^3)=\tfrac{8}{15}\Gamma/(TH)=\tfrac{16}{75}(g_R/g_*)\,T_R^4/T^5$ by eq.~(\ref{eq:Hss}); multiplying by $\kappa_YT_R=\rho_\phi a^3/S_{\rm fin}$ gives eq.~(\ref{eq:D}); the numerical solutions give $\kappa_Y=0.70$ for $T_R\lesssim50$ MeV, in agreement with $\mathcal C=0.016$. For the pre-existing bath, $S=S_i=\tfrac43\rho_{R,i}a_i^3/T_i$ is constant, so $\mathcal D_{\rm tr}=\kappa_YT_RS_i/(\rho_{\phi,i}a_i^3)=\tfrac43\kappa_Y\,(\rho_{R,i}/\rho_{\phi,i})\,(T_R/T_i)$. With $\rho_{R,i}=3(1-r_i)m^2\Mpl^2$, $\rho_{\phi,i}=3r_im^2\Mpl^2$, $T_i$ from $\rho_{R,i}=\tfrac{\pi^2}{30}g_iT_i^4$ and $T_R=(90/\pi^2g_R)^{1/4}\sqrt{\Gamma\Mpl}$ one finds $T_R/T_i=(g_i/g_R)^{1/4}(1-r_i)^{-1/4}\sqrt{c_\Gamma/4\pi}\,m/\Mpl$, which gives eq.~(\ref{eq:Dtr}). For $r_i=0.025$, $g_i=106.75$, $g_R=10.75$: $T_i=0.537\sqrt{m\Mpl}$ and $T_\times=0.19\,T_R^{4/5}(m\Mpl)^{1/10}$. For $m\le\Mpl$ the largest possible $T_\times$ is $\simeq9\times10^{2}\,T_R^{4/5}$ GeV, which exceeds $131.7$ GeV only for $T_R\gtrsim0.08$ GeV. We have no closed form for the width of the crossover, which is why the sum of the two terms is quoted to $15\%$ there.
+
+\section{Susceptibility}
+In units of $T^2/6$ per species, with flavour-universal potentials, hypercharge neutrality reads $n_g[\mu_Q+2\mu_u-\mu_d-\mu_L-\mu_e]+2\mu_H=0$ (the Higgs term carries the bosonic factor). With $\mu_u=\mu_Q+\mu_H$, etc., this gives $\mu_H=\tfrac37(\mu_L-\mu_Q)$. Then $B=12\mu_Q$, $B-L=12\mu_Q-9\mu_L+3\mu_H$, and $\mu_{\rm CS}=9\mu_Q+3\mu_L$. For $B-L=0$, $\mu_L=\tfrac{25}{18}\mu_Q$ and $\mu_Q=\tfrac{6}{79}\mu_{\rm CS}$, so $n_B=\tfrac{12}{79}T^2\mu_{\rm CS}$. For $\mu_{\rm CS}=0$, $\mu_L=-3\mu_Q$ and $B/(B-L)=28/79$.
+
+\section{K\"ahler metric of the blow-up modulus}
+For $K=-2\ln\vol$ with $\vol=\gamma(\tau_b^{3/2}-\tau_s^{3/2})$ and $\tau=\tfrac12(T+\bar T)$, $K_{s\bar s}=\tfrac14\partial_{\tau_s}^2K$. For $\tau_s^{3/2}\ll\tau_b^{3/2}$, $K=-2\ln(\gamma\tau_b^{3/2})+2\tau_s^{3/2}/\tau_b^{3/2}+\dots$, hence $K_{s\bar s}\simeq3\gamma/8\sqrt{\tau_s}\vol$. We checked this against the exact second derivative at $\vol=1.5\times10^{14}$, $\tau_s=25.1$ (four digits).
+
+
+\section{Robustness to the width and the initial energy}\label{app:rob}
+Table~\ref{tab:rob} varies the total width ($c_\Gamma$: $0.3$ is the dark-radiation floor, $8$ the upper benchmark, $550$ the Higgs-boson channel for $z_0=1$, section~\ref{sec:seq}) and the initial energy fraction $r_i$ ($0.025$ is the largest the barrier allows; smaller values correspond to a displacement tuned toward the minimum). The pre-oscillation and Affleck--Dine limits come from the plateau (\ref{eq:Dtr}) and the AD yield, so they scale as
+\begin{equation}
+\vol_{\rm pre}\propto\big(\sqrt{c_\Gamma}/r_i\big)^{2/3},\qquad
+\vol_{\rm AD}(\zeta=1)\propto\big(\sqrt{c_\Gamma}/r_i\big)^{2/3},\qquad
+\vol_{\rm AD}(M_*=M_s)\propto\big(\sqrt{c_\Gamma}/r_i\big)^{4/9},
+\end{equation}
+the decay-bath limits from $T_R\propto\sqrt{c_\Gamma}\,m^{3/2}$ as $\vol_{\rm EW},\vol_{\rm BBN}\propto c_\Gamma^{2/9}$ (independent of $r_i$), and the required baryon number per decay as $\epsilon\propto c_\Gamma^{-1/2}$ at fixed $\vol$ ($c_\Gamma^{-1/3}$ at the BBN edge).
+\begin{table}[h]\centering\small\setlength{\tabcolsep}{3pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccccccc}\toprule
+ & $\vol_{\rm pre}$ & $\vol_{\rm EW}$ & $\vol_{\rm BBN}$ & $\epsilon$ range & $\vol_{\rm AD}(\zeta{=}1)$ & $\vol_{\rm AD}(M_s)$ & $Y_B^{\max}$ (axion)\\ \midrule
+\input{tab_rob.tex}\end{tabular}}
+\caption{Sensitivity of the headline results (Swiss-cheese family, $\epsilon_{\rm AD}=0.51$). $\vol_{\rm pre}$: any asymmetry made before the modulus oscillates ($Y^{\rm init}=10^{-2}$); $\vol_{\rm EW}$: electroweak baryogenesis in the decay bath ($T_R\ge6.1$ GeV); $\vol_{\rm BBN}$: $T_R\ge5$ MeV; $\epsilon$ range: required baryon number per decay from the smallest controlled volume ($2.5\times10^3$) to the BBN edge; $\vol_{\rm AD}$: baryonic Affleck--Dine with $M_*=\Mpl$ and $M_*=M_s$; last column: largest $Y_B$ allowed by eq.~(\ref{eq:Fmax}) for the blow-up axion over the ten vacua on the full history.}\label{tab:rob}\end{table}
+The axion exclusion is insensitive to both inputs. The largest value anywhere in the table, $\vol\simeq5\times10^8$ for $c_\Gamma=550$ together with $r_i=2.5\times10^{-4}$, is seven orders of magnitude below $\vol\sim10^{15}$.
+
+\begin{thebibliography}{99}
+\bibitem{BBN}M.~Kawasaki, K.~Kohri, N.~Sugiyama, ``MeV-scale reheating temperature and thermalization of neutrino background,'' Phys.\ Rev.\ D \textbf{62}, 023506 (2000), astro-ph/0002127.
+\bibitem{BBNb}S.~Hannestad, ``What is the lowest possible reheating temperature?,'' Phys.\ Rev.\ D \textbf{70}, 043506 (2004), astro-ph/0403291.
+\bibitem{BBNc}P.~F.~de Salas \emph{et al.}, ``Bounds on very low reheating scenarios after Planck,'' Phys.\ Rev.\ D \textbf{92}, 123534 (2015), arXiv:1511.00672.
+\bibitem{Coughlan}G.~D.~Coughlan \emph{et al.}, ``Cosmological problems for the Polonyi potential,'' Phys.\ Lett.\ B \textbf{131}, 59 (1983).
+\bibitem{BKN}T.~Banks, D.~B.~Kaplan, A.~E.~Nelson, ``Cosmological implications of dynamical supersymmetry breaking,'' Phys.\ Rev.\ D \textbf{49}, 779 (1994), hep-ph/9308292.
+\bibitem{dCCQR}B.~de Carlos, J.~A.~Casas, F.~Quevedo, E.~Roulet, ``Model independent properties and cosmological implications of the dilaton and moduli sectors of 4D strings,'' Phys.\ Lett.\ B \textbf{318}, 447 (1993), hep-ph/9308325.
+\bibitem{BBCQ}V.~Balasubramanian, P.~Berglund, J.~P.~Conlon, F.~Quevedo, ``Systematics of moduli stabilisation in Calabi-Yau flux compactifications,'' JHEP \textbf{03} (2005) 007, hep-th/0502058.
+\bibitem{CQS}J.~P.~Conlon, F.~Quevedo, K.~Suruliz, ``Large-volume flux compactifications: moduli spectrum and D3/D7 soft supersymmetry breaking,'' JHEP \textbf{08} (2005) 007, hep-th/0505076.
+\bibitem{CPS}K.~Choi, W.-I.~Park, C.~S.~Shin, ``Cosmological moduli problem in large volume scenario and thermal inflation,'' JCAP \textbf{03} (2013) 011, arXiv:1211.3755.
+\bibitem{CCQ}M.~Cicoli, J.~P.~Conlon, F.~Quevedo, ``Dark radiation in LARGE volume models,'' Phys.\ Rev.\ D \textbf{87}, 043520 (2013), arXiv:1208.3562.
+\bibitem{HT}T.~Higaki, F.~Takahashi, ``Dark radiation and dark matter in large volume compactifications,'' JHEP \textbf{11} (2012) 125, arXiv:1208.3563.
+\bibitem{CBQ}M.~Cicoli, C.~P.~Burgess, F.~Quevedo, ``Fibre inflation: observable gravity waves from IIB string compactifications,'' JCAP \textbf{03} (2009) 013, arXiv:0808.0691.
+\bibitem{DLR}S.~Davidson, M.~Losada, A.~Riotto, ``Baryogenesis at low reheating temperatures,'' Phys.\ Rev.\ Lett.\ \textbf{84}, 4284 (2000), hep-ph/0001301.
+\bibitem{Garcia}M.~A.~G.~Garcia, S.~E.~Henrich, W.~Ke, K.~A.~Olive, ``Leptogenesis and low reheating temperatures,'' arXiv:2607.08663.
+\bibitem{McDonald}J.~McDonald, ``Weakly interacting massive particle densities in decaying-particle-dominated cosmology,'' Phys.\ Rev.\ D \textbf{43}, 1063 (1991).
+\bibitem{GKR}G.~F.~Giudice, E.~W.~Kolb, A.~Riotto, ``Largest temperature of the radiation era and its cosmological implications,'' Phys.\ Rev.\ D \textbf{64}, 023508 (2001), hep-ph/0005123.
+\bibitem{CoHarigaya}R.~T.~Co, K.~Harigaya, ``Axiogenesis,'' Phys.\ Rev.\ Lett.\ \textbf{124}, 111602 (2020), arXiv:1910.02080.
+\bibitem{Snowmass}G.~Elor \emph{et al.}, ``New Ideas in Baryogenesis: A Snowmass White Paper,'' arXiv:2203.05010.
+\bibitem{Asadi}P.~Asadi, D.~Cyncynates, S.~Gori, ``Axiverse baryogenesis,'' arXiv:2511.15794.
+\bibitem{BCKMQ}R.~Blumenhagen, J.~P.~Conlon, S.~Krippendorf, S.~Moster, F.~Quevedo, ``SUSY breaking in local string/F-theory models,'' JHEP \textbf{09} (2009) 007, arXiv:0906.3297.
+\bibitem{DRT14}M.~D'Onofrio, K.~Rummukainen, A.~Tranberg, ``The sphaleron rate in the minimal standard model,'' Phys.\ Rev.\ Lett.\ \textbf{113}, 141602 (2014), arXiv:1404.3565.
+\bibitem{KN}M.~Kawasaki, K.~Nakayama, ``Baryon asymmetry in heavy moduli scenario,'' arXiv:0705.0079.
+\bibitem{HKT1}T.~Higaki, K.~Kamada, F.~Takahashi, ``Higgs, moduli problem, baryogenesis and large volume compactifications,'' JHEP \textbf{09} (2012) 043, arXiv:1207.2771.
+\bibitem{IJT}K.~Ishiwata, K.~S.~Jeong, F.~Takahashi, ``Moduli-induced baryogenesis,'' JHEP \textbf{02} (2014) 062, arXiv:1312.0954.
+\bibitem{AQ}L.~Aparicio, M.~Cicoli, S.~Krippendorf, A.~Maharana, F.~Muia, F.~Quevedo, ``Sequestered de Sitter string scenarios: soft-terms,'' JHEP \textbf{11} (2014) 071, arXiv:1409.1931.
+\bibitem{ACM}R.~Allahverdi, M.~Cicoli, F.~Muia, ``Affleck--Dine baryogenesis in type IIB string models,'' arXiv:1604.03120.
+\bibitem{CCO}M.~Cicoli, S.~Cotellucci, T.~Otsuka, ``Sequestered string models imply split supersymmetry,'' JHEP \textbf{01} (2024) 059.
+\bibitem{code}V.~H.~Thakur, \emph{Entropy-walls-LVS: code and data for ``The dark-radiation budget of baryogenesis in modulus-dominated universes''}, version 3.5, \url{https://github.com/vishal1601-2005/Entropy-walls-LVS} (2026), MIT licence.
+\bibitem{HNT} T. Higaki, K. Nakayama, F. Takahashi, ``Moduli-induced axion problem,'' JHEP 07 (2013) 005, arXiv:1304.7987.
+\bibitem{KW}G.~Kane, M.~W.~Winkler, ``Baryogenesis from a modulus dominated universe,'' JCAP \textbf{02} (2020) 019, arXiv:1909.04705.
+\bibitem{ADS}R.~Allahverdi, B.~Dutta, K.~Sinha, ``Baryogenesis and late-decaying moduli,'' Phys.\ Rev.\ D \textbf{82}, 035004 (2010), arXiv:1005.2804.
+\bibitem{KSWY}G.~Kane, J.~Shao, S.~Watson, H.-B.~Yu, ``The baryon-dark matter ratio via moduli decay after Affleck-Dine baryogenesis,'' JCAP \textbf{11} (2011) 012, arXiv:1108.5178.
+\bibitem{Cui}Y.~Cui, ``Natural baryogenesis from unnatural supersymmetry,'' JHEP \textbf{12} (2013) 067, arXiv:1309.2952.
+\bibitem{ACN}G.~Arcadi, L.~Covi, M.~Nardecchia, ``Out-of-equilibrium baryogenesis and superweakly interacting massive particle dark matter,'' Phys.\ Rev.\ D \textbf{89}, 095020 (2014), arXiv:1312.5703.
+\bibitem{ACNb}G.~Arcadi, L.~Covi, M.~Nardecchia, ``Gravitino dark matter and low-scale baryogenesis,'' Phys.\ Rev.\ D \textbf{92}, 115006 (2015), arXiv:1507.05584.
+\bibitem{Haghi}B.~Shams Es Haghi, ``Baryogenesis and primordial black hole dark matter from heavy metastable particles,'' arXiv:2212.11308.
+\end{thebibliography}
+\end{document}

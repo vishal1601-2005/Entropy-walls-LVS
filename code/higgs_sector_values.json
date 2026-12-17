@@ -1,0 +1,7 @@
+{"_note": "numbers printed by `python3 higgs_sector.py` (KW eqs. 12-16 with exact F-terms of the explicit vacua), per unit z0^2; mu = -4.0 z0 m32/V",
+ "rows": [
+  {"V": 2.63e5, "mPhi_over_m32": 3.29e-3, "mu_over_m32": 1.53e-5, "mH_sqrtV_over_m32": 3.177, "Ghh_over_Gaa": 1.643e-3, "GHH_over_Gaa": 3.995e3},
+  {"V": 3.40e6, "mPhi_over_m32": 8.36e-4, "mu_over_m32": 1.18e-6, "mH_sqrtV_over_m32": 3.174, "Ghh_over_Gaa": 1.496e-4, "GHH_over_Gaa": 5.678e3},
+  {"V": 1.24e7, "mPhi_over_m32": 4.22e-4, "mu_over_m32": 3.24e-7, "mH_sqrtV_over_m32": 3.172, "Ghh_over_Gaa": 4.427e-5, "GHH_over_Gaa": 6.631e3},
+  {"V": 4.52e7, "mPhi_over_m32": 2.13e-4, "mu_over_m32": 8.86e-8, "mH_sqrtV_over_m32": 3.171, "Ghh_over_Gaa": 1.296e-5, "GHH_over_Gaa": 7.658e3},
+  {"V": 1.66e8, "mPhi_over_m32": 1.07e-4, "mu_over_m32": 2.41e-8, "mH_sqrtV_over_m32": 3.170, "Ghh_over_Gaa": 3.759e-6, "GHH_over_Gaa": 8.760e3}]}

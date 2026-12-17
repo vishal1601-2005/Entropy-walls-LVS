@@ -1,3 +1,5 @@
+# NOTE: attractor (decay-bath) solver. Its values of D(T_R) and eta_{B,L}(T_R) apply only where the decay bath has
+# reached T_gen, i.e. T_cross > T_gen (m >~ 4e6 GeV, T_R >~ 1 GeV). For general moduli use twobath.py.
 import numpy as np, json
 from scipy.integrate import solve_ivp
 from scipy.optimize import brentq
