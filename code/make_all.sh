@@ -26,6 +26,8 @@ python3 make_figures.py        # paper/figures/fig_{dilution,eff,eps,admap}.png
 python3 universal_budget.py    # Gamma_aa check against stored T_R; R_min (Sec. 6.5)
 python3 visible_mass_bound.py  # metric-independent bound on visible fermion pairs (Table 7 of the paper)
 python3 product_kahler_width.py  # closed form for product no-scale Kahler potentials (Table 8)
+python3 ceilings_map.py        # map of the ceilings (Fig. in the Discussion)
+python3 corridor_benchmark.py  # near-threshold limit on eps_CP (Table in Sec. 6.5)
 python3 axion_mass_check.py    # the light-axion assumption (Sec. 6.5)
 python3 uplift_check.py        # Minkowski uplift of the explicit vacua (Sec. 6.1)
 cd ../paper && pdflatex -interaction=nonstopmode entropy_walls_v3.tex >/dev/null && pdflatex -interaction=nonstopmode entropy_walls_v3.tex >/dev/null
