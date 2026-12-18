@@ -1,3 +1,15 @@
+* Prior art for the plateau dilution: Apers-Conlon-Copeland-Mosny-Revello (JCAP 08 (2024) 018) give the (Gamma/m)^(1/2) dilution of a pre-existing relic for an O(1) radiation fraction; cited; our additions are the r_i dependence, the LVS barrier bound r_i <= 0.025 and the crossover to the decay bath.
+## Map of ceilings and near-threshold limit
+* `ceilings_map.py`, Fig. (Discussion): largest Y_B/Y_obs per mechanism class vs volume.
+* `corridor_benchmark.py`, Table (Sec. 6.5): including the phase space of the pair, a visible pair with natural sensitivity supplies the asymmetry only for eps_CP >~ 1e-4 (smallest volume) to 2e-3 (largest); the earlier mass bound is a necessary condition only.
+
+## Reframing
+* Retitled "Ceilings on Baryogenesis in Modulus-Dominated Universes: Entropy, Sphalerons, Axion Velocity and Dark Radiation"; abstract and introduction organised by ceilings per mechanism class; credit for the maximal-rotation (axiogenesis) bound added; the implication for the superpartner scale stated in the Discussion.
+
+## Prior art and numbers audit
+* Prior art added (Sec. 1): Allahverdi-Cicoli-Dutta-Sinha (JCAP 10 (2014) 002) derived the dark-radiation constraint on the visible width for dark matter; Allahverdi-Dutta-Sinha (PRD 83, 083502) and Dhuria-Hati-Sarkar (arXiv:1508.04144) treat modulus branching into a baryogenic sector with the branching ratio as a parameter. Abstract no longer claims the axion width as new.
+* Numbers audit: |mu_GM| range 4e5-8e6 GeV (was 3e5), exponent range p >~ 25-530 (higgsino) / 30-640 (gaugino).
+
 * Bibliography: every reference now carries a title, each checked against an arXiv/ADS/publisher page (two titles first written from memory were wrong and were corrected).
 
 ## Assumption checks and FULL=1

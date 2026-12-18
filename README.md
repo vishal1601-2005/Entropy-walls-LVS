@@ -1,4 +1,4 @@
-# The Dark-Radiation Budget of Baryogenesis in Modulus-Dominated Universes
+# Ceilings on Baryogenesis in Modulus-Dominated Universes: Entropy, Sphalerons, Axion Velocity and Dark Radiation
 
 Code, data and LaTeX source for the paper by Vishal H. Thakur
 (Department of Physics, Fergusson College, Pune, India; ORCID [0009-0008-8406-0508](https://orcid.org/0009-0008-8406-0508)).
@@ -11,8 +11,7 @@ The repository was previously titled *Entropy Walls and Sphaleron Windows in the
 
 ## What the paper does
 
-A modulus that dominates the early universe erases any earlier baryon asymmetry, so the asymmetry has to be produced in its decay.
-When the modulus has a light axion partner, this is a dark-radiation problem.
+A modulus that dominates the early universe erases any earlier baryon asymmetry. For each class of mechanism the paper gives a ceiling on the asymmetry that depends only on the modulus mass and width, and evaluates the ceilings in explicit LVS vacua.
 
 1. **The budget.** The width to the axion is geometric (`Gamma_aa = m^3/(16 pi n M_Pl^2)` for `K = -n ln(T+Tbar)`; general formula in terms of the axion kinetic matrix), so every visible channel obeys `Br_X <= B_a^max Gamma_X/Gamma_aa` and the required baryon number per decay scales as `sqrt(Delta N_eff)`.
    A visible fermion pair of mass `M_X` supplies the asymmetry only if `M_X/m >= sqrt(R_min/(12 kappa_X^2))`, independently of the matter Kahler metric.
@@ -43,6 +42,8 @@ When the modulus has a light axion partner, this is a dark-radiation problem.
 | `product_kahler_width.py` | closed-form axion width for product no-scale Kahler potentials; cross-check against the general formula (agreement 1e-9); families table |
 | `axion_mass_check.py` | the light-axion assumption: instanton-induced axion mass vs the limit from being relativistic at recombination |
 | `uplift_check.py` | anti-D3 uplift of the explicit vacua to Minkowski space: shifts of the modulus mass and of the budget numbers (axion width unchanged) |
+| `ceilings_map.py` | the map of ceilings: largest Y_B/Y_obs per mechanism class vs volume (`paper/figures/fig_ceilings.png`) |
+| `corridor_benchmark.py` | near-threshold phase-space limit: smallest eps_CP for which a visible pair with the natural sensitivity can supply the asymmetry |
 | `k3_axion_width.py` | exact axion width of the light K3-fibre mode (`2.5 x` the volume-modulus value) and of the K3 volume eigenstate (`2.0`) in the three explicit vacua |
 | `dr_baryo.py`, `make_dr_outputs.py`, `darkrad.py` | Boltzmann history with a hidden fluid; required `epsilon` vs `Delta N_eff`; higgsino-chain bound for `eps_CP = 1e-3` and `1` (`paper/tab_dr.tex`, `fig_drbaryo.png`) |
 | `twobath.py`, `gen_twobath_tables.py`, `barrier.py`, `robustness.py` | two-bath solver and dilution laws; LVS barrier (`r_i <= 0.025`); sensitivity to `c_Gamma`, `r_i` |
