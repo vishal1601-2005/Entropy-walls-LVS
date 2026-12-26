@@ -21,6 +21,8 @@ A modulus that dominates the early universe erases any earlier baryon asymmetry.
 4. **Kinetic bound** `F <~ 4e10 GeV` on axion-driven, sphaleron-mediated mechanisms, evaluated on the full history of ten explicit vacua.
 5. Application to LVS channel by channel, with BBN imposed; Affleck-Dine baryogenesis checked against the validity of the effective theory.
 
+**Current version:** `paper/entropy_walls_v4.tex` (revised). The v3 files are kept for history.
+
 ## Layout
 
     paper/   entropy_walls_v3.tex, entropy_walls_v3.pdf, tab_*.tex (generated), figures/*.png

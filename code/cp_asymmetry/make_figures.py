@@ -28,7 +28,7 @@ plt.tight_layout(); plt.savefig("figures/fig_F.png", dpi=220); plt.close()
 
 # --- fig_feas: couplings required in the contact regime
 w = np.linspace(0.1, 0.8, 300)
-req = [(r"$\mathcal{V}=1.2\times10^{7}$", 2.2e-4), (r"$\mathcal{V}=4.5\times10^{7}$", 5.6e-4), (r"$\mathcal{V}=1.7\times10^{8}$", 1.3e-3)]
+req = [(r"$\mathcal{V}=1.2\times10^{7}$", 3.0e-4), (r"$\mathcal{V}=4.5\times10^{7}$", 7.5e-4), (r"$\mathcal{V}=1.7\times10^{8}$", 1.8e-3)]
 fig, ax = plt.subplots(figsize=(5.8, 4.3))
 for (k, v), c in zip(req, ["C0", "C1", "C3"]):
     ax.loglog(w, v / (w ** 2 * Fm), color=c, label=k)
@@ -43,7 +43,7 @@ y = np.logspace(-3, 6, 600)
 fig, ax = plt.subplots(figsize=(5.8, 4.0))
 for p, c in zip([0.25, 0.025, 0.0025], ["C0", "C1", "C2"]):
     ax.loglog(y / 2, p * 2 * y / (1 + y ** 2), color=c, label=r"$R\eta{\rm Br}_V/4=%g$" % p)
-ax.axhspan(1.1e-4, 1.3e-3, color="0.85")
+ax.axhspan(1.4e-4, 1.8e-3, color="0.85")
 ax.set_xlabel(r"$\Delta M/\Gamma_2$"); ax.set_ylabel(r"net $\epsilon$"); ax.set_ylim(1e-6, 0.5); ax.legend(fontsize=8)
 plt.tight_layout(); plt.savefig("figures/fig_res.png", dpi=220); plt.close()
 
@@ -59,7 +59,7 @@ mc = np.linspace(1.0, 10, 200)
 ax.loglog(mc[mc >= 1.5], 3.15e-3 / mc[mc >= 1.5] ** 2, "C0-", label="contact, $3.15\\times10^{-3}/m^2$")
 ax.loglog(mc[mc <= 1.5], 3.15e-3 / mc[mc <= 1.5] ** 2, "C0--")
 ax.axvspan(0.9, 1.5, color="0.9")
-for lo, hi, c in [(2.2e-4 / 0.12, 1.3e-3 / 0.12, "C2"), (2.2e-4 / 2.2, 1.3e-3 / 2.2, "C4")]:
+for lo, hi, c in [(3.0e-4 / 0.12, 1.8e-3 / 0.12, "C2"), (3.0e-4 / 2.2, 1.8e-3 / 2.2, "C4")]:
     ax.axhspan(lo, hi, color=c, alpha=0.18)
 ax.set_xlim(0.01, 10); ax.set_ylim(1e-5, 0.3)
 ax.set_xlabel(r"$m_{\tilde f}/M_X$"); ax.set_ylabel(r"$\epsilon_V^{\max}/|z|^2$"); ax.legend(fontsize=7.5, loc="lower left")

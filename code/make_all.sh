@@ -17,6 +17,7 @@ python3 gen_twobath_tables.py  # two-bath history for the vacua, cross-model and
 python3 gen_effic_eps.py       # eta_{B,L}(T_R) and epsilon(V) -> effic_eps.json
 python3 sequestered_channels.py  # power-law check vs exact F-terms; sequestered channel table -> paper/tab_seqch.tex
 python3 dr_baryo.py           # dark radiation vs required baryon number per decay; higgsino-chain bound -> dr_baryo.json
+python3 shower_yield.py        # pairs from final-state showers -> paper/tab_shower.tex
 python3 ad_scan_Mstar.py       # Affleck-Dine operator-scale scan
 python3 robustness.py          # sensitivity to c_Gamma and r_i -> robustness.json
 python3 make_tables2.py        # paper/tab_*.tex (dilution, blow-up axion, cross-model)

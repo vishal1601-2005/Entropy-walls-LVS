@@ -20,7 +20,7 @@ fig, ax = plt.subplots(1, 2, figsize=(9.6, 4.6))
 for V, c in ((1.24e7, 'C0'), (4.52e7, 'C1'), (1.66e8, 'C2'), (1e9, 'C3')):
     Bs = np.array([0.004, 0.01, 0.02, 0.04, 0.08, 0.16, 0.3]); pts = [eps_req(V, B) for B in Bs]
     ax[0].plot([p[1] for p in pts], [p[0] for p in pts], '-o', ms=3, color=c, label=r'$\mathcal{V}=%s$' % (sci(V, 1).strip('$')))
-ax[0].axvline(0.3, color='gray', ls='--', lw=1); ax[0].text(0.32, 2.2e-5, r'$\Delta N_{\rm eff}=0.3$', fontsize=8, color='gray', rotation=90)
+ax[0].axvline(0.17, color='gray', ls='--', lw=1); ax[0].text(0.182, 2.2e-5, r'$\Delta N_{\rm eff}=0.3$', fontsize=8, color='gray', rotation=90)
 ax[0].axhline(2*ECP, color='k', ls=':', lw=1.2); ax[0].text(0.011, 2.9e-3, r'$2\epsilon_{\rm CP}^{\max}$ ($\mathrm{Br}=1$)', fontsize=8)
 ax[0].set_xscale('log'); ax[0].set_yscale('log'); ax[0].set_xlim(0.01, 5); ax[0].set_ylim(2e-5, 1e-2); ax[0].set_xlabel(r'$\Delta N_{\rm eff}$'); ax[0].set_ylabel(r'required $\epsilon$ per visible decay'); ax[0].grid(alpha=.3, which='both'); ax[0].legend(fontsize=7.5, loc='lower right')
 Vs = [r['V'] for r in D['hh']]; er = [r['eps_req'] for r in D['hh']]

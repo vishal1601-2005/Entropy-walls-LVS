@@ -10,7 +10,7 @@ def interp(x, xs, ys, log=True):                       # log-log interpolation, 
     xs = np.log10(xs); ys = np.log10(ys); o = np.argsort(xs)
     f = np.interp(np.log10(x), xs[o], ys[o]); return 10**f
 # (1) anything made before the modulus oscillates: D_tr Y_init, Y_init <= 1e-2
-c1 = 15*V**-1.5*1e-2/Yobs
+c1 = 18.1*V**-1.5*1e-2/Yobs   # prefactor matching the full two-bath solution (robustness.py)
 # (2) made in the thermal bath at the electroweak epoch with (mu/T)_max = 1: xi * (D_ss + D_tr)(131.7 GeV)
 #     D_ss = 0.16 (g_R/g_*) (T_R/131.7)^5 (decay bath, Eq. 4), D_tr = 15 V^(-3/2) (plateau, Eq. 6); T_R(V) from the full-history rows
 epsV_ = np.array([r['V'] for r in E['eps']]); epsT_ = np.array([r['TR'] for r in E['eps']])

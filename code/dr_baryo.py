@@ -18,11 +18,11 @@ for Ba in (0.02, 0.0833, 0.2, 0.5):
 # (2) required eps vs B_a and Delta N_eff at the sequestered-window volumes; Higgsino bound
 KWmax = 7e-4
 hs = {1.24e7: 4.427e-5, 4.52e7: 1.296e-5, 1.66e8: 3.759e-6}      # Gamma_hh/Gamma_aa per z0^2 (higgs_sector.py; mu = -4.0 z0 m32/V)
-print("\n(2) V, T_R(B_a^max), B_a^max (dNeff<=0.3), eps_req(B_a^max), z0_min for eps_CP = 7e-4, 1e-2, 1 ; mu_min [GeV] ; eps_max(z0=1)")
+print("\n(2) V, T_R(B_a^max), B_a^max (dNeff<=0.17), eps_req(B_a^max), z0_min for eps_CP = 7e-4, 1e-2, 1 ; mu_min [GeV] ; eps_max(z0=1)")
 out['hh'] = []
 for V, r1 in hs.items():
     m = m_of_V(V)
-    Bm = brentq(lambda B: eps_req(V, B)[1]-0.3, 0.01, 0.4)               # B_a at Delta N_eff = 0.3
+    Bm = brentq(lambda B: eps_req(V, B)[1]-0.17, 0.005, 0.4)               # B_a at Delta N_eff = 0.17 (ACT DR6, 95% CL)
     e, dn, TR = eps_req(V, Bm)
     row = dict(V=V, m=m, Bmax=Bm, TR=TR, eps_req=e, r1=r1)
     for tag, ecp in (("kw", KWmax), ("1e-2", 1e-2), ("1", 1.0)):
